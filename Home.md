@@ -1,3 +1,100 @@
+## 🧠 1. Collaboration & Conflict
+
+	•	Tell me about a time you disagreed with a teammate.
+	•	Describe a conflict with your manager and how you handled it.
+	•	Tell me about a time you had to give difficult feedback.
+	•	Have you ever had to work with someone difficult?
+	•	How do you handle disagreements in design discussions?
+	•	Tell me about a time you changed someone’s mind.
+
+👉 What they’re testing: humility, communication, respect
+
+## 🚀 2. Leadership (Without Authority)
+	•	Tell me about a time you led a project without formal authority.
+	•	Describe a situation where you influenced cross-team decisions.
+	•	How do you handle situations where people don’t agree with your direction?
+	•	Tell me about a time you mentored someone.
+	•	Give an example of when you drove alignment across teams.
+
+👉 L5 tip: This category is heavily weighted
+
+## 🌫️ 3. Ambiguity & Problem Solving
+	•	Tell me about a time requirements were unclear.
+	•	How do you approach problems with no clear solution?
+	•	Describe a time you had to make a decision with incomplete data.
+	•	Tell me about a time you created structure out of chaos.
+	•	How do you prioritize when everything seems urgent?
+
+👉 They want: structured thinking + action bias
+
+## 💥 4. Failure & Resilience
+	•	Tell me about a time you failed.
+	•	Describe a project that didn’t go as planned.
+	•	Tell me about a mistake you made in production.
+	•	What’s the hardest problem you’ve faced?
+	•	Tell me about a time you had to recover from a setback.
+
+👉 Key: ownership + learning (no blame)
+
+## 📈 5. Impact & Ownership
+	•	Tell me about your most impactful project.
+	•	Describe a time you went above your responsibilities.
+	•	Tell me about a time you improved a system or process.
+	•	How have you increased efficiency in your team?
+	•	Tell me about a time you took initiative.
+
+👉 L5 expects: measurable impact
+
+## 🧩 6. Decision Making & Trade-offs
+	•	Tell me about a difficult technical decision.
+	•	Describe a time you had to balance speed vs quality.
+	•	Tell me about a time you disagreed with a design but moved forward anyway.
+	•	How do you make decisions under pressure?
+	•	Tell me about a time you had to simplify a complex system.
+
+👉 They want: judgment + pragmatism
+
+## 🤝 7. Team & Culture Fit (Googleyness Core)
+	•	What does a good team look like to you?
+	•	How do you ensure inclusivity in a team?
+	•	Tell me about a time you helped someone succeed.
+	•	How do you handle diverse perspectives?
+	•	What does “being Googley” mean to you?
+
+👉 Watch for: empathy + collaboration
+
+## 🔍 8. Learning & Growth Mindset
+	•	Tell me about something new you learned recently.
+	•	Describe a time you had to learn quickly.
+	•	Tell me about a time you received critical feedback.
+	•	How do you stay current with technology?
+	•	Tell me about a time you changed your approach.
+
+👉 They want: curiosity + adaptability
+
+## ⚖️ 9. Ethics & Integrity
+	•	Tell me about a time you faced an ethical dilemma.
+	•	Have you ever disagreed with a business decision?
+	•	What would you do if asked to cut corners?
+	•	Tell me about a time you spoke up.
+
+👉 These are subtle but important
+
+## ⚡ 10. Execution & Delivery
+	•	Tell me about a time you had a tight deadline.
+	•	Describe a time you had to deliver under pressure.
+	•	Tell me about a time you had to make trade-offs to ship.
+	•	How do you handle multiple priorities?
+
+👉 L5: balance execution + leadership
+
+
+
+
+
+
+***
+
 1. Tell me about a time when you handled a difficult stakeholder?
 
 2. Why do you think we should not hire you?
