@@ -29,3 +29,6 @@
 * Tell me about some constructive feedback you received from a manager or a peer?
 * Tell me about a skill set that you observed in a peer or mentor that you want to develop in the next six months?
 
+## 30 Questions
+https://www.techinterviewhandbook.org/behavioral-interview-questions/
+
