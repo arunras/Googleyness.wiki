@@ -6,6 +6,7 @@
 	•	Have you ever had to work with someone difficult?
 	•	How do you handle disagreements in design discussions?
 	•	Tell me about a time you changed someone’s mind.
+        •       Tell me about a time you had a conflict and needed to influence somebody else?
 
 👉 What they’re testing: humility, communication, respect
 
