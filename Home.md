@@ -1,3 +1,9 @@
+## STAR
+⚠️ **Situation:**  
+📚 **Task:**  
+🚀 **Action:**  
+🏆 **Result:**  
+
 ## 🧠 1. Collaboration & Conflict
 
 	•	Tell me about a time you disagreed with a teammate.
