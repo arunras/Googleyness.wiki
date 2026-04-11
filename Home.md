@@ -1,11 +1,16 @@
 ## STAR
 ⚠️ **Situation:**  
 
-📚 **Task:**  
+
+🎯 **Task:**  
+
 
 🚀 **Action:**  
 
+
 🏆 **Result:**  
+
+
 
 ## 🧠 1. Collaboration & Conflict
 
