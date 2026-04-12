@@ -12,6 +12,11 @@
 
 
 
+## 🏕️ STORIES
+1. Report of Shipments (TMS)
+2. Inbound Files (Version)
+3. Migrating Legacy System (C++) to Spring Boot (Microservices)
+
 ## 🧠 1. Collaboration & Conflict
 
 	•	Tell me about a time you disagreed with a teammate.
