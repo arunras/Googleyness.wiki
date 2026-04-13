@@ -1,14 +1,14 @@
 ## STAR
-⚠️ **Situation:**  
+⚠️ **SITUATION:**  
 
 
-🎯 **Task:**  
+🎯 **TASK:**  
 
 
-🚀 **Action:**  
+🚀 **ACTION:**  
 
 
-🏆 **Result:**  
+🏆 **RESULT:**  
 
 
 
