@@ -30,3 +30,11 @@ Always connect answers to:
 * Scalability
 * Correctness
 * Maintainability
+
+## 🎯 How to present in interview (Pro tip)
+1. Draw boxes quickly (don't over-detail)
+2. Explain **flow first, then design decisions**
+3. Emphasize:
+  * Why this design
+  * Trade-offs
+  * Scalability 
