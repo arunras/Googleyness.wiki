@@ -1,3 +1,5 @@
+🧠 Behavioral Interview Cheat Sheet (Senior Software Engineer)
+
 ## 1. Inbound Files Versioning
 
 **Theme:** Ambiguity, Design, Cross-Team
@@ -104,3 +106,8 @@
 * **Be specific:** technical + decision + impact
 * **End strong:** learning or impact
 * **Keep answers:** 60-90 seconds
+
+## 🎯 Core Strategy
+* Reuse 3-4 strong stories, adapt angle
+* Focus on: **Impact + Ownership + Decisions + Learning**
+* Keep answers **clear, structured (START), and concise**
