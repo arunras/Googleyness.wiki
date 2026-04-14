@@ -1,5 +1,5 @@
 ***
-**Story 4 — Performance Optimization:**  
+**Story 4 — Performance Optimization:** SQL, Backend Scaling 
 ***
 👉 Best for: **impact, problem solving, production, prioritization**
 
