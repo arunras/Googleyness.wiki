@@ -15,3 +15,18 @@ Example:
 * Ownership
 * Decision-making
 * Learning
+
+## 🔥 Most Important (Google loves these)
+Be ready to answer these **very clearly:**
+1. Why this design?
+2. What are the trade-offs?
+3. How does it scale?
+4. What happens in edge cases?
+5. How did you influence others?
+
+## ⚡ Pro Tip (Google-level signal)
+Always connect answers to:
+* Simplicity
+* Scalability
+* Correctness
+* Maintainability
