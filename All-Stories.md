@@ -75,3 +75,32 @@
 * **Action:** Added acceptant criteria + early validation
 * **Impact:** Better delivery predicability
 
+***
+
+## 🔥 Question → Story Mapping
+| Question Type | Use Story |
+|:---|:--|
+| Failure | #2 Shipment Reports |
+| Conflict | #7 SQL Disagreement |
+| Leadership | #3 Migration, #5 Mentorship |
+| Impact | #3 Migration, #4 Performance |
+| Ambiguity | #1 Versioning, #2 Reports |
+| Ownership | #6 Incident, #8 Risk |
+| Pressure | #6 Incident, #9 Deadline |
+| Alignment | #1 Versioning, #10 Cross-Team |
+| Process Improvement | #11 Process |
+| Hard Problem | #1 Versioning |
+
+## ⚡ Power Phrases (Use in Answers)
+* "I took ownership of..."
+* "I aligned stakeholders by..."
+* "I focused on impact and risk..."
+* "I broke the problem into..."
+* "The key trade-offs was..."
+* "What I learned was..."
+
+## 🚀 Final Tips (Game Changer)
+* **Start strong:** "One example was..."
+* **Be specific:** technical + decision + impact
+* **End strong:** learning or impact
+* **Keep answers:** 60-90 seconds
