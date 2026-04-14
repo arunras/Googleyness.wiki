@@ -1,4 +1,8 @@
+***
+
 🔍 **Architecture & Design**  
+
+***
 
 ### 1. How did you define service boundaries?
 I used a domain-driven approach. I analyzed the legacy system to identify cohesive business capabilities—like shipment processing, reporting, and ingestion—and mapped them into separated services.
@@ -36,6 +40,8 @@ It helped us standardize development and accelerate delivery across services.
 
 🔄 **Migration Strategy**  
 
+***
+
 ### 4. Why did you use the Strangler pattern?
 A full rewrite would have been high risk and disruptive. The Strangler pattern allowed us to:
 * Gradually replace parts of the legacy system
@@ -66,7 +72,9 @@ This reduced risk compared to a big-bang data migration.
 
 ***
 
-⚙️ **Technical Depth
+⚙️ **Technical Depth**
+
+***
 
 ### 7. How did services communicate?
 We primarily used **REST APIs** for synchronous communication between services.
@@ -102,6 +110,8 @@ This gave us much better visibility compared to the **legacy system**.
 
 ⚖️ **Trade-offs & Challenges**  
 
+***
+
 ### 10. What were the biggest challenges?
 
 The biggest challenges were:
@@ -133,6 +143,8 @@ We managed this by:
 *** 
 
 🚀 **Impact & Leadership**
+
+***
 
 ### 13. What was your role specifically?
 I drove the backend design and migration strategy, defined service boundaries, and collaborated with teams to implement and integrate the new services.
