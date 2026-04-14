@@ -29,11 +29,11 @@ I also ensured changes were incremental and safe to avoid production risk.
 
 Moree importantly, we improved our approach to performance by adding better monitoring and query review practices.
 
-✅ **User this story for:**  
-* Performance / scaling
-* Production issues
-* Data-driven decisions
-* Prioritization
-* Biggest impact
-
 ***
+
+🎯 **User this story for:**  
+> * Performance / scaling
+> * Production issues
+> * Data-driven decisions
+> * Prioritization
+> * Biggest impact
