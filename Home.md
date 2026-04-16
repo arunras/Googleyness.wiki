@@ -1,4 +1,5 @@
 ## STAR
+
 ⚠️ **SITUATION:**  
 
 
@@ -9,6 +10,28 @@
 
 
 🏆 **RESULT:**  
+
+
+🤔 **REFLECTION:**  
+
+
+
+> [!NOTE]
+> This is a standard note block.
+
+> [!TIP]
+> This is a helpful tip.
+
+> [!IMPORTANT]
+> This is an important piece of information.
+
+> [!WARNING]
+> Critical content that demands attention.
+
+> **Note**
+> This is a simple note block using standard blockquote and bold text.
+
+
 
 
 
