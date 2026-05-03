@@ -82,7 +82,7 @@ Let me walk through the high-level design for handling inbound files with versio
 
 This layer reads raw inbound files and extracts basic structure. It does not contain business logic—it just prepare data for processing.
 
-**2. Transformer Interface (Key Design Decision)
+**2. Transformer Interface (Key Design Decision)**  
 
 This is a critical component. It introduces **explicit version metadata** into the system.
 
