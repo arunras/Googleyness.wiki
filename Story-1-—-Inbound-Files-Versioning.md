@@ -4,7 +4,7 @@
 👉 Best for: **ambiguity, system design, cross-team**
 
 ⚠️ **SITUATION:**  
-We had a backend system processing inbound files with multiple versions and formats, but there was not clear standard for handling version differences across teams.
+We had a backend system processing inbound files with multiple versions and formats, but there was no clear standard for handling version differences across teams.
 
 🎯 **TASK:**  
 I needed to design a scalable solution that could handle current and future versions without duplication or fragile logic.
