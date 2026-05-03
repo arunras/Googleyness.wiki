@@ -7,7 +7,7 @@
 We had a backend system processing inbound files with multiple versions and formats, but there was no clear standard for handling version differences across teams.
 
 🎯 **TASK:**  
-I needed to design a scalable solution that could handle current and future versions without duplication or fragile logic.
+I needed to design a scalable solution that could handle current and future versions without code duplication or fragile logic.
 
 🚀 **ACTION:**  
 * Identified lack of **explicit version handling** as root problem
