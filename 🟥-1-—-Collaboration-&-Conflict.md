@@ -1,4 +1,4 @@
-## 1. Describe a conflict with your manager and how you handled it?
+# 1. Describe a conflict with your manager and how you handled it?
 
 Sure — one situation that stands out was when I had a disagreement with my manager regarding the design approach for implementing a backend feature. 
 
@@ -16,7 +16,9 @@ I made sure to keep the conversation collaborative, focusing on what would be be
 🏆 **Result:**         
 We agreed on a hybrid approach—delivering a simplified version first while planning for improvements in the next iteration. This allowed us to meet the deadline without compromising system quality. Over time, this approach reduced rework and improved system performance. It also strengthened trust between me and my manager, as they saw that I was thinking both short-term and long-term. 
 
-## 2. Tell me about a time you disagreed with a teammate?
+___
+
+# 2. Tell me about a time you disagreed with a teammate?
 Sure — One situation I remember was during a backend implementation where we were designing SQL queries to fetch data for multiple related functionalities.     
 
 ⚠️ **Situation:**       
@@ -42,7 +44,9 @@ We aligned on using multiple optimized queries tailored to each use case. This i
 
 Additionally, the discussion helped us align better on the principle of balancing code reuse with performance considerations.”
 
-## 3. How do you handle disagreement in design discussions?
+___
+
+# 3. How do you handle disagreement in design discussions?
 I see disagreement in design discussions as a healthy part of building good systems, especially when people bring different perspective.     
 
 My approach is to first understand the other person's viewpoint—what problem they're optimizing for, whether it's speed of delivery, simplicity, or scalability. Once I understand that, I try to frame the discussion around trade-offs rather than opinions.    
@@ -57,7 +61,9 @@ Ultimately, if a decision is mad that differs from my initial viewpoint, I commi
 
 EXAMPLE: For example, in one case I disagreed on using a single generic SQL query vs optimized queries. We reviewed execution plans and data volume, and aligned on a more efficient approach.
 
-## 4. Tell me about a time you changed someone's mind?
+___
+
+# 4. Tell me about a time you changed someone's mind?
 Sure — one example that comes to my mind is when I influenced a teammate's approach to designing a data retrieval solution.   
 
 
@@ -99,7 +105,7 @@ And once a decision is made, even if it's not my preferred approach, I fully com
 
 For me, the priority is always the success of the system and the team, not being right.
 
-## 4. Tell me about a time you changed someone's mind? — Final Combined Answer
+## 4.3 Tell me about a time you changed someone's mind? — Final Combined Answer
 Sure — one example that comes to mind is when I influenced a teammate's approach to designing a data retrieval solution.
 
 ⚠️ **Situation:**    
@@ -120,7 +126,9 @@ After evaluating both approaches together, we aligned on using optimized queries
 
 More importantly, the way we approached the discussion helped build trust—we were able to challenge each other's ideas while still making it a collaborative decision.
 
-## 5. Tell me about a time you had to give a difficult feedback?
+___
+
+# 5. Tell me about a time you had to give a difficult feedback?
 Sure — one situation that stands out was when I had to give feedback to a teammate regarding code quality and maintainability.
 
 ⚠️ **Situation:**  
@@ -141,7 +149,9 @@ The teammate was receptive to the feedback and we worked together to refactor th
 
 More importantly, it strengthened out working relationship because the feedback was delivered in a supportive and collaborative way.
 
-## 6. Have you ever had to work with someone difficult?
+___
+
+# 6. Have you ever had to work with someone difficult?
 Yes, I have. One situation that stands out was when I worked with a teammate who had a very different working style from mine.
 
 ⚠️ **SITUATION:**  
@@ -167,7 +177,9 @@ We found a good balance between speed and quality. The number of rework cycles d
 
 More importantly, it turned a potentially difficult working relationship into a productive one.
 
-## 7. Tell about a time you had a conflict and needed to influence teammates?
+___
+
+# 7. Tell about a time you had a conflict and needed to influence teammates?
 Sure — one situation I recall was when two teammates had a disagreement on how to design a data processing component in a backend system.
 
 ⚠️ **Situation:**  
@@ -198,3 +210,56 @@ By focusing on trade-offs and involving both of them in the evaluation, I made t
 We aligned on the hybrid approach, which improved performance while keeping the codebase maintainable. The team moved forward efficiently, and the tension between the teammates was resolved.
 
 More importantly, it helped establish a better pattern for future design discussions—focusing on data and shared goals instead of individual opinions.
+
+___
+
+# 8. What types of team members do you find difficult to work with? 
+
+✅ **Strong Answer**  
+
+I've found that the most challenging situation are usually not about personality, but about **misalignment in communication or priorities**.
+
+For example, I've worked with team members who preferred to move very quickly and make decisions with limited discussion, while I tent to prefer understanding the trade-offs and ensuring alignment before committing to a design. Initially, that difference in style created some friction because we were optimize for different things.
+
+What I've learned is that most conflicts come from different perspectives rather than bad intentions. Instead of focusing on the person, I focus on understanding their goals and adapting my communication style. For example, if someone is focused on speed, I'll frame discussion around risks and business impact rather than technical details alone.
+
+Over time, I've found that building alignment early and making trade-offs explicit usually resolves those challenges and often leads to better decisions.
+
+🔥 **Strong Story-Based Version**  
+
+One situation that comes to mind was during a design discussion for a backend system. A teammate wanted to implement a quick solution to meet a deadline, while I was concerned about long-term maintainability because multiple services would depend on it.
+
+Initially, we disagreed because we were optimizing for different goals-speed versus long-term scalability.  
+
+Rather than debating the design itself, I tried to understand the business pressure driving the urgency. Once I understood that, I proposed a compromise: we delivered a simpler version that met the deadline while structuring the design so  it could be extended later.  
+
+The project was delivered on time, and we avoided a larger redesign in the future.
+
+That experience taught me that the hardest situations usually come from different priorities, not difficult people. My approach is to understand the underlying concerns and find a solution that addresses both perspectives. 
+
+🎯 **Google-Friendly Closing**  
+> I don't think of people difficult to work with. I think different people optimize for different goals, and my job is to understand those goals and help the team reach alignment.
+
+
+💡 **TIPs**  
+
+> [!TIP]
+> This is a **tricky behavioral question**. The interview is **not** look for you to criticize coworkers. They're evaluating:
+> * Self-awareness
+> * Emotional intelligence
+> * Collaboration skills
+> * How you handle conflict and different working style
+> 
+> Avoid answers like:  
+> ❌ People you're lazy  
+> ❌ People who aren't smart  
+> ❌ People who don't listen  
+> ❌ Difficult personalities  
+> This can make you sound judgmental.  
+>
+> ✅ The excellent Google-Style, it demonstrates:
+> * Collaboration
+> * Empathy
+> * Adaptability
+> * Respect for diverse perspectives
+> * Low ego
