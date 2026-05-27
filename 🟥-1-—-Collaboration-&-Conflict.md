@@ -1,6 +1,6 @@
 # 1. Conflict with Manager?
 
-❓ Describe a conflict with your manager and how you handled it?
+> ❓ Describe a conflict with your manager and how you handled it?
 
 Sure — one situation that stands out was when I had a disagreement with my manager regarding the design approach for implementing a backend feature. 
 
@@ -20,7 +20,11 @@ We agreed on a hybrid approach—delivering a simplified version first while pla
 
 ___
 
-# 2. Tell me about a time you disagreed with a teammate?
+# 2. Disagreed with a teammate?
+
+>❓ Tell me about a time you disagreed with a teammate?
+
+
 Sure — One situation I remember was during a backend implementation where we were designing SQL queries to fetch data for multiple related functionalities.     
 
 ⚠️ **Situation:**       
