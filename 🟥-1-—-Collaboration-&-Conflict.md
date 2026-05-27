@@ -2,7 +2,7 @@
 
 > ❓ Describe a conflict with your manager and how you handled it?
 
-Sure — one situation that stands out was when I had a disagreement with my manager regarding the design approach for implementing a backend feature. 
+Sure — one situation that stands out was when I had a disagreement with my manager regarding the design approach for a backend feature. 
 
 ⚠️ **Situation:**     
 We were working on a critical enhancement in our system (TMS), and my manager suggested a quicker implementation approach to meet tight deadlines. However, I felt that the approach might lead to technical debt and scalability issues in the future.
