@@ -11,7 +11,7 @@ I needed to ensure we delivered on time without compromising system stability.
 
 🚀 **ACTION:**  
 I focused on prioritization and execution:
-* Identified must-have vs nice-to-have features
+* Identified **must-have** vs **nice-to-have** features
 * Broke work into small, parallel tasks
 * Focused on delivering a minimal viable solution first
 * Maintained close communication with stakeholders for quick decisions
