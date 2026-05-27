@@ -52,7 +52,10 @@ Additionally, the discussion helped us align better on the principle of balancin
 
 ___
 
-# 3. How do you handle disagreement in design discussions?
+# 3. Disagreement in design discussions?
+
+> ❓ How do you handle disagreement in design discussions?
+
 I see disagreement in design discussions as a healthy part of building good systems, especially when people bring different perspective.     
 
 My approach is to first understand the other person's viewpoint—what problem they're optimizing for, whether it's speed of delivery, simplicity, or scalability. Once I understand that, I try to frame the discussion around trade-offs rather than opinions.    
@@ -69,7 +72,10 @@ EXAMPLE: For example, in one case I disagreed on using a single generic SQL quer
 
 ___
 
-# 4. Tell me about a time you changed someone's mind?
+# 4. Changed someone's mind?
+
+> ❓ Tell me about a time you changed someone's mind?
+
 Sure — one example that comes to my mind is when I influenced a teammate's approach to designing a data retrieval solution.   
 
 
@@ -134,7 +140,10 @@ More importantly, the way we approached the discussion helped build trust—we w
 
 ___
 
-# 5. Tell me about a time you had to give a difficult feedback?
+# 5. Difficult feedback?
+
+> ❓ Tell me about a time you had to give a difficult feedback?
+
 Sure — one situation that stands out was when I had to give feedback to a teammate regarding code quality and maintainability.
 
 ⚠️ **Situation:**  
@@ -157,7 +166,10 @@ More importantly, it strengthened out working relationship because the feedback 
 
 ___
 
-# 6. Have you ever had to work with someone difficult?
+# 6. Work with someone difficult?
+
+> ❓ Have you ever had to work with someone difficult?
+
 Yes, I have. One situation that stands out was when I worked with a teammate who had a very different working style from mine.
 
 ⚠️ **SITUATION:**  
@@ -185,7 +197,10 @@ More importantly, it turned a potentially difficult working relationship into a 
 
 ___
 
-# 7. Tell about a time you had a conflict and needed to influence teammates?
+# 7. Conflict and Influence teammates?
+
+> ❓ Tell about a time you had a conflict and needed to influence teammates?
+
 Sure — one situation I recall was when two teammates had a disagreement on how to design a data processing component in a backend system.
 
 ⚠️ **Situation:**  
