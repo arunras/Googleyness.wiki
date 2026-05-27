@@ -263,3 +263,71 @@ That experience taught me that the hardest situations usually come from differen
 > * Adaptability
 > * Respect for diverse perspectives
 > * Low ego
+
+___
+
+# 9. Tell me about a time when you faced technical and people challenges at the same time?
+
+⚠️ **SITUATION:**  
+
+In my current role, we needed to support multiple versions of inbound files from external partners. Different services consumed these files, and over time each team had implemented version handling differently.
+
+The **technical challenge** was designing a scalable versioning solution that could support schema evolution and backward compatibility without creating maintenance overhead.
+
+At the same time, there was a **people challenge** because different teams had different opinions on how versioning should work. Some teams preferred keeping version logic local to their service for flexibility, while others wanted a centralized approach for consistency.
+
+🎯 **TASK:**  
+
+My responsibility was to help define a solution that would work across teams while ensuring the system remained scalable and maintainable.
+
+🚀 **ACTION:**  
+
+I approached it from both the technical and collaboration sides.
+
+On the technical side:  
+* I analyzed existing implementations and identified inconsistencies.
+* I proposed introducing **explicit version metadata** and a standardized version-aware processing approach.
+* I documented the design, trade-offs, backward compatibility strategy and migration path.
+
+On the people side:
+* Instead of pushing my solution immediately, I met with representatives from each team to understand their concerns.
+* I realized their resistance wasn't about design itself-its was about ownership and migration effort.
+* I reframed the discussion around shared goals: reducing duplication, simplifying onboarding of new file versions, and minimizing future maintenance costs.
+* I incorporated feedback into the design and adjusted the migration plan to allow incremental adoption rather than a disruptive rewrite.
+
+🏆 **RESULT:**  
+
+We aligned on a common versioning strategy and successfully rolled it out across multiple services.
+
+As a result:
+* Version handling became consistent across teams.
+* New file versions could be introduced with significantly less effort.
+* Backward compatibility was preserved for existing integrations.
+* The collaboration process also improved because teams felt their concerns were heard and reflected in the final design.
+
+🤔 **REFLECTION:**  
+
+This experience taught me that complex engineering problems are often only partly technical. Success depends on understanding stakeholder concerns, building alignment, and creating solutions that address both technical requirements and team needs.
+
+🔥 **Google-Friendly Closing**  
+> The technical solution wasn't the hardest part. The real challenge was aligning different perspectives and finding an approach that teams could confidently adopt. That experience reinforced the importance of collaboration when solving large-scale engineering problems.
+
+💡 **TIPs**  
+> [!TIP]
+> This is very common **Google behavioral question** because it tests whether you can handle **technical complexity and interpersonal challenges simultaneously**. Your **Inbound File Versioning** story is actually perfect for this.
+
+❓ **Likely Google Follow-Up Questions**  
+
+These follow-up are often more important than the initial story because they reveal your influence, judgement, and collaboration style.
+
+> [!IMPORTANT]
+> 1. Which team disagreed the most and why?
+> 2. How did you. handle someone who strongly opposed your proposal?
+> 3. What compromises did you make?
+> 4. What would have happened if you couldn't get consensus?
+> 5. How did you know your solution was the right one?
+> 6. Did you have authority over those teams?
+> 7. What trade-offs did you accept to gain alignment?
+> 8. Would you make the same decision today?
+
+
