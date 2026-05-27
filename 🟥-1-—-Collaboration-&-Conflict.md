@@ -1,4 +1,6 @@
-# 1. Describe a conflict with your manager and how you handled it?
+# 1. Conflict with Manager?
+
+❓ Describe a conflict with your manager and how you handled it?
 
 Sure — one situation that stands out was when I had a disagreement with my manager regarding the design approach for implementing a backend feature. 
 
