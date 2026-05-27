@@ -15,7 +15,7 @@ I facilitated alignment by:
 * Breaking down the problem into **shared vs team-specific needs**
 * Proposing a **common interface/contract** while allowing flexibility
 * Backing decisions with technical reasoning and trade-offs
-* Driving agreement though discussion not authority
+* Driving agreement through discussion not authority
 
 I focused on finding a solution that worked for everyone rather than optimizing for one team.
 
