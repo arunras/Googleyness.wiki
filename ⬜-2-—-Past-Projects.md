@@ -1,5 +1,21 @@
 # ✅ Tell Me About Your Past Projects
 
+🔥 **Short Version (60 seconds)**  
+
+I've worked on several backend and distributed systems projects, but three stands out.
+
+First, I led an **Inbound File Versioning** initiative that standardized how multiple file formats and versions were processed across services while maintaining backward compatibility.
+
+Second, I developed a **Shipment Reporting System** for a Transportation Management System, where I had to balance changing requirements with a tight deadline and deliver incrementally.
+
+Third, in the previous role, I helped migrate a legacy C++ application to Spring Boot Microservices, improving scalability and maintainability.
+
+Across these projects, I've focused on scalable backed design, cross-team collaboration, and solving complex technical problems in production environments.  
+
+___
+
+📚 **Story**  
+
 Over the last several years, I've primarily worked on backend systems in the supply chain and logistics domain, focusing on scalability, reliability, and maintainability.
 
 Three projects that best represent my experience are:
@@ -24,18 +40,7 @@ I was responsible for designing and implementing backend services, defining serv
 
 Across these projects, my responsibilities typically included system design, backend development, cross-team collaboration, troubleshooting production issues, and ensuring solutions were scalable and maintainable.
 
-
-🔥 **Short Version (60 seconds)**  
-
-I've worked on several backend and distributed systems projects, but three stands out.
-
-First, I led an **Inbound File Versioning** initiative that standardized how multiple file formats and versions were processed across services while maintaining backward compatibility.
-
-Second, I developed a **Shipment Reporting System** for a Transportation Management System, where I had to balance changing requirements with a tight deadline and deliver incrementally.
-
-Third, in the previous role, I helped migrate a legacy C++ application to Spring Boot Microservices, improving scalability and maintainability.
-
-Across these projects, I've focused on scalable backed design, cross-team collaboration, and solving complex technical problems in production environments.
+___
 
 💡 **TIPs**  
 
