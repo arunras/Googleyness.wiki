@@ -16,7 +16,7 @@ Instead of pushing back directly, I scheduled a one-on-one discussion with my ma
 I made sure to keep the conversation collaborative, focusing on what would be best for the product and the team rather than proving my point.
 
 🏆 **Result:**         
-We agreed on a hybrid approach—delivering a simplified version first while planning for improvements in the next iteration. This allowed us to meet the deadline without compromising system quality. Over time, this approach reduced rework and improved system performance. It also strengthened trust between me and my manager, as they saw that I was thinking both short-term and long-term. 
+We agreed on a hybrid approach—delivering a simplified version first while planning for improvements in the next iteration. This allowed us to meet the deadline without compromising system quality. Over time, this approach reduced rework and improved system performance. It also strengthened trust between me and my manager, as he saw that I was thinking both short-term and long-term. 
 
 ___
 
