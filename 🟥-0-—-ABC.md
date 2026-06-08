@@ -1,5 +1,7 @@
 # ✅ Why Google?
 
+> Why do you want to work at Google?
+
 🔥 **Strong 45-Second Version**  
 
 What attracts me to Google is the combination of large-scale technical challenges and a collaborative engineering culture. I enjoy solving complex backend and distributed systems problems, such as designing scalable architectures and building systems that evolve over time. Google operates at a scale where those challenges become even more interesting, and I'm excited by the opportunity to contribute to systems that impact millions of users. I also value Google's culture of technical excellent, data-driven decision-making, and continuous learning, which aligns closely with how I like to work and grow as an engineer.
