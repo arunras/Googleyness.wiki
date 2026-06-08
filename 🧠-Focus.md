@@ -7,14 +7,14 @@ Here are key strategies to develop and maintain laser focus:
 * **Set Clear, Small Goals:** Define a single, clear goal before starting, breaking large project into smaller, manageable tasks to make progress feel attainable.
 * **Fixation Focus Training:** For immediate focus, pick a small object and stare at it for 1-3 minutes, bringing your attention back whenever it wanders. 
 * **Maintain Physical Health:** Ensure sufficient sleep, proper nutrition, and regular exercise, which are fundamental to sustaining focus and productively.
-* **Use Visual Aids:** Use whiteboards or calendar to keep your main goals visible, helping to keep you mind anchored on what is important.
+* **Use Visual Aids:** Use whiteboards or calendar to keep your main goals visible, helping to keep your mind anchored on what is important.
 
 **Short-term Fixes for Immediate Focus**  
 
 * **[2-Minute Drill:](https://mcpress.mayoclinic.org/healthy-brain/from-overwhelmed-to-laser-focused-in-two-minutes-flat/):** Stare at a small, stationary object or a black screen for 1-3 minutes to train your mind to ignore distractions.
 * **[Set a Timer:](https://www.youtube.com/watch?v=77WWUstcJ4o):** Use a timer to set a hard deadline for a task, creating a sense of urgency that forces focus.
 
-**Long-term Hapbits for Sustained Focus**  
+**Long-term Habits for Sustained Focus**  
 
-* **[Prioritize Ruthlessly](https://www.youtube.com/watch?v=2gMS6DGGi5w):** Decide what matters most and schedule those taks first, fitting everything else around them.
-* **Control the "Monkey Mind":** Actively train your mind to stay on topic and reduce wandering throughts.
+* **[Prioritize Ruthlessly](https://www.youtube.com/watch?v=2gMS6DGGi5w):** Decide what matters most and schedule those tasks first, fitting everything else around them.
+* **Control the "Monkey Mind":** Actively train your mind to stay on topic and reduce wandering thoughts.
