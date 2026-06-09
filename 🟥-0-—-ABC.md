@@ -36,3 +36,46 @@ Overall, I see Google as a place where I can both contribute my experience build
 > ❌ "Google is prestigious."  
 >
 > ✅ Instead, connect **Google's mission, engineering culture, and the type of problems you enjoy solving** to your own experience.
+
+___
+
+# ✅ Why Tesla?
+
+> Why do you want to work at Tesla?  
+
+What excites me about **Tesla** is the opportunity to work on engineering problems that have a direct impact on the real world.  
+
+Throughout my career, I've enjoyed solving complex backend and systems challenges, whether it was standardizing **Inbound File Processing** across multiple services, delivering business-critical reporting systems, or modernizing legacy applications into microservices. What motivates me most is building solutions that are scalable, reliable, and have meaningful impact.
+
+Tesla stands out because engineering is at the center of the company's ability to innovate. The pace of execution, the level of ownership engineers have, and the focus on solving difficult problems are all thins that strongly appeal to me.
+
+I'm particularly excited about the opportunity to contribute to systems that support products and operations at massive scale. I enjoy environments where engineers are expected to think end-to-end, move quickly, and continuously improve systems rather than simply maintain them.
+
+Most importantly, Tesla is working on challenges that matter-from accelerating sustainable transportation to improving manufacturing and operational efficiency. The opportunity to apply my backend and distributed systems experience to problems with that level of impact is very motivating to me.
+
+
+🔥 **Strong 45-Second Version**  
+
+What attracts me to Tesla is the combination of technical complexity, speed, and real-world impact. Throughout my career, I've enjoyed solving challenging backend and distributed systems problems and taking ownership of solutions from design through delivery. Tesla operates in an environment where engineers are expected to move quickly, solve difficult problems, and have a direct impact on the business.. That's exactly the type of environment where I do my best at work, and I'm exited about the opportunity to contribute to a mission that has tangible impact on the world.
+
+🚀 **If You're Applying for a Software Engineering Role**  
+
+A very strong ending is:  
+> What excites me most is the chance to work on systems where software directly influence large-scale operations and real-world outcomes. That combination of technical challenge, ownership, and impact is what makes Tesla especially compelling to me.
+
+This sounds much stronger than focusing on Tesla's brand or products because it connects **your engineering motivations to Tesla's culture and mission**.
+
+
+> [!TIP]
+> For Tesla, your answer should be different form Google.  
+> Google values **collaboration, scale, and innovation**.  
+> Tesla values:  
+> * Speed
+> * Ownership
+> * Engineering Excelence
+> * Solving real-world problems
+> * Mission-driven impact
+>
+> ❌ Avoid generic answers like:  
+> * Tesla is a great company. 
+> * I like electric cars.
