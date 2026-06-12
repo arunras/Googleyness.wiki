@@ -153,7 +153,7 @@ We were working on a backend feature, and during code reviews I noticed that a t
 My responsibility was to ensure we maintained high code quality standards while also supporting my teammate's growth, without discourage them.
 
 🚀 **Action:**  
-Instead of giving feedback directly in critical tone on the pull request, I scheduled on one-on-one discussion. I started by acknowledging the positive aspects of their work—like meeting functional requirements and delivering on time.
+Instead of giving feedback directly in critical tone on the pull request, I scheduled a one-on-one discussion. I started by acknowledging the positive aspects of their work—like meeting functional requirements and delivering on time.
 
 Then I shared my feedback with specific examples, focusing on the code rather the person. For example, I pointed out areas where separating concerns or improving structure could make the code easier to maintain and extend. I also explained the long-term impact, such as increased complexity for future changes.
 
