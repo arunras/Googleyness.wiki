@@ -1,4 +1,4 @@
-## 1.1. Tell me about a time you mentored someone? - Story 1
+# 1.1. Tell me about a time you mentored someone? - Story 1
 Sure — one example that stands out is when I mentored a junior developer on our backend team who was new to Java and backend system design.
 
 ⚠️ **Situation:**  
@@ -24,7 +24,7 @@ To make it practical I paired with them on a refactor of their feature and showe
 🏆 **Result:**  
 Over time, I saw a noticeable improvement in their coding style and design thinking. In subsequent tasks, they started structuring code more cleanly and asking better design-related questions.
 
-It also reduced the amount of rework needed in code reviews, and they became ore confident working independently.
+It also reduced the amount of rework needed in code reviews, and they became more confident working independently.
 
 For me, it was rewarding because I was able to help someone grow technically while also improving the overall code quality of the team.
 
