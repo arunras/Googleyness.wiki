@@ -97,7 +97,7 @@ After reviewing the data and trade-offs together, my teammate agreed with the ap
 
 More importantly, the discussion helped us align on making data-driven design decisions rather than defaulting to generalization.
 
-## 4.1. How did you ensure they felt heard?
+✅ **FollowUp 1: How did you ensure they felt heard?**  
 I made a conscious effort to first understand their perspective before presenting mine. I asked them to walk me through their reasoning and what they were optimizing for, and I actively listened without interrupting.
 
 I also acknowledged the valid part of their approach—specifically the benefit of reusability and simpler implementation—so it didn't feel like I was dismissing their idea.
@@ -106,7 +106,8 @@ When I shared my concerns, I framed them as trade-offs rather than saying one ap
 
 By keeping the discussion collaborative and focusing on the problem rather than the person, it became a joint decision instead of a disagreement, which helped ensure they felt heard and respected.
 
-## 4.2. What if they still disagreed?
+
+✅ **FollowUp 2: What if they still disagreed?**  
 If they still disagreed, my approach is to keep focused on data and shared goals rather than trying to win the argument.
 
 First, I would suggest validating both approaches through a quick experiment—for example, comparing query execution plans, measuring response times, or testing with sample data. That helps turn the discussion into an objective evaluation rather than a subjective debate.
@@ -117,7 +118,7 @@ And once a decision is made, even if it's not my preferred approach, I fully com
 
 For me, the priority is always the success of the system and the team, not being right.
 
-## 4.3 Tell me about a time you changed someone's mind? — Final Combined Answer
+✅ **4.3 Tell me about a time you changed someone's mind? — Final Combined Answer**
 Sure — one example that comes to mind is when I influenced a teammate's approach to designing a data retrieval solution.
 
 ⚠️ **Situation:**    
