@@ -1,3 +1,8 @@
+# 1. Mentored someone?
+> ❓ Tell me about a time you mentored someone? 
+
+___
+
 # 2. Led Project without Authority?
 > ❓ Tell me about a time you led project without formal authority?
 
@@ -47,3 +52,71 @@ I also ensured we had **clear guidelines and patterns**, so developers didn't sp
 Finally, I aligned with the team and stakeholders on priorities, making sure we focused refactoring efforts on high-impact areas that would actually reduce future development time. 
 
 As a result, we were able to improve the codebase progressively without delaying feature delivery, and in many cases, it actually sped up development by reducing rework and complexity. 
+
+___
+
+# 3. Influenced cross-team decision?
+> ❓ Describe a situation where you influenced cross-team decision?
+
+⚠️ **Situation:**  
+Our system processed **Inbound Files** through a shared Transformer interface owned by the Platform team. These inbound files had multiple versions with slightly different formats-newer versions typically added more fields, but there was a lot of overlap.  
+
+However, the Transformer interface did not expose the version of the inbound file. As a result, downstream services had to infer version or implement separate logic paths, which led to duplicated code, inconsistent handling, and reduce maintainability.  
+
+🎯 **Task:**  
+As a consumer of this interface, I wanted to improve code quality and reduce duplication by applying a more structure design. However, that required a change from the Platform team, so I needed to influence a cross-team decision.  
+
+🚀 **Action:**  
+I started by clearly identify the problem and its impact:
+* Duplicate logic across multiple services
+* Difficulty maintaining code as new versions were introduced
+* Increased risk of inconsistencies and bugs
+
+Then I proposed a solution:
+* Enhance the Transformer interface to include explicit version metadata for inbound files
+* Use that version information on the consumer side to implement a **Template Method Design Pattern**, where shared logic is centralized and version-specific behavior is handled in a structured way.
+
+To influence the Platform team, I:
+* Documented the current challenges with concrete examples
+* Showed how the proposed change would simplify consumer implementations and improve maintainability across teams
+* Highlighted that this was a **low-impact-change** to the interface with high downstream benefits
+* Engaged in discussions to understand their concerns and incorporated their feedback  
+
+I framed the discussion around **system-wide benefits**, not just my team's benefits.  
+
+🏆 **Result:**  
+The Platform team agreed to enhance the Transformer interface to include version information. This enabled us to implement a cleaner design using the **Template Method Pattern**, significantly reducing duplicate code and improving maintainability.  
+
+Overtime, this approach made it easier to support new file versions with minimal changes, and other teams benefited from the improved interface as well.  
+
+More importantly, it established a better contract between platform and consumer teams, making future integrations more scalable and consistent.
+
+___
+
+# 4. People don't agree with your direction?
+> ❓ How to you handle situation where people don't agree with your direction?  
+
+When people don't agree with my direction, I treat it as a signal that either the trade-offs are not clear or we're optimizing for different priorities. My goal is not to convince immediately, but to reach the best decision for the system.  
+
+**First**, I made sure I fully understand their concerns. I asked questions to clarify what they are optimizing for - whether it's delivery speed, simplicity, performance, or maintainability. This helps ensure the disagreement is about the same problem, not different assumptions.  
+
+**Then**, I shift the conversation from opinions to **data-driven** and **trad-offs**. I try to bring objective inputs such as performance impact, scalability implications, or design complexity. If it's a backend scenario I may loo at things like **query execution plans, latency, or system load** to ground the discussion.  
+
+If there are still multiple valid approaches, I propose a structured comparison or small experiment, so we can validate assumptions instead of debating them.  
+
+At the same time, I stay open to changing my own view if I realize their approach is better after evaluating the trade-offs, I adopt it.  
+
+Ultimately, if a decision is made even if it's not my preferred option. I full commit to it and focus on making it successfully. My priority is always the best outcome for the team and system, not being right.
+
+___
+
+# 5. Drive alignment across teams?
+> ❓ Give me and example of when you drove alignment across teams?  
+
+Sure - one example was when I drove alignment between the Platform team and multiple consumer teams around improving how we handled inbound file processing in our system.
+
+⚠️ **Situation:**  
+
+
+
+
