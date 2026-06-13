@@ -32,7 +32,7 @@ For me, it was rewarding because I was able to help someone grow technically whi
 
 ___
 
-# 2. Led Project without Authority?
+# 2. Lead Project without Authority?
 > ❓ Tell me about a time you led project without formal authority?
 
 Sure — one example that stands out is when I led an effort to refactor a legacy backend system to improve maintainability and scalability.
