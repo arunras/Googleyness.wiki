@@ -111,12 +111,65 @@ Ultimately, if a decision is made even if it's not my preferred option. I full c
 ___
 
 # 5. Drive alignment across teams?
-> ❓ Give me and example of when you drove alignment across teams?  
+> ❓ Give me an example of when you drove alignment across teams?  
 
 Sure - one example was when I drove alignment between the Platform team and multiple consumer teams around improving how we handled inbound file processing in our system.
 
 ⚠️ **Situation:**  
+We had a shared Transformer interface owned by Platform team that processed Inbound Files for multiple downstream services. However, the interface did not expose version information. Each consumer team was independently trying to handle versioning in their own way, which led to duplicated logic, inconsistent handling, and maintenance overhead.  
 
+Different teams had difference opinions - some wanted to keep logic local for flexibility, while others wanted a centralized solution for consistency.  
+
+🎯 **Task:**  
+Although I was on the consumer side, I took ownership of driving alignment because the lack of standardization was impacting multiple teams and creating long-term technical debt.  
+
+🚀 **Action:**  
+I started by gathering inputs from all stakeholders - Platform and consumer teams - to understand their concerns and constraints.  
+
+Then I:  
+* Documented the current issue with concrete examples of duplication and inconsistencies.
+* Highlighted the impact on maintainability and new version onboarding complexity across team.
+* Proposed a solution where the Platform team would expose **explicit version metadata** in the Transformer interface.
+* On the consumer side, we would use that version information to implement a cleaner design using the **Template Method Pattern**, ensuring share logic with version-specific behavior handled properly.  
+
+To drive alignment, I focused on:  
+* Framing the problem as a **system-wide contract issue**, not a single-team problem.
+* Emphasizing **low risk and backward compatibility** of the proposed change.
+* Ensuring each team's concerns were acknowledged and incorporated into final design.  
+
+I also facilitated discussions between teams to resolve concerns around interface stability and ownership boundaries.  
+
+🏆 **Result:**  
+We reached alignment across teams on enhancing the interface to include version metadata. This enabled consumers to simplify their logic, eliminate duplication, and adopt a more structured design approach.  
+
+Over time, this improved consistency across services and reduced the effort required to support new file versions, since the responsibility was clearly defined at the right layer.  
+
+===
+
+✅ **FollowUp: How did you ensure all teams agreed?**  
+
+I focused on creating alignment through transparency, data, and inclusion rather than trying to push to decision.  
+
+**First**, I made sure all stakeholders were involved early. I spoke with both the Platform team and consumer teams to understand their perspectives - some were concerned about interface stability, while others prioritized flexibility or simplicity on their side.  
+
+**Then**, I reframed the discussion around shared goals - like maintainability, consistency, and scalability across the system - so it wasn't seen as one team's preference over another.  
+
+To make the decision objective, I:
+* Documented current challenges like duplicated logic and inconsistencies.
+* Provided concrete examples showing how different teams were solving the same problems differently.
+* Outlined solution options with clear **trade-offs**, including risks and impact.  
+
+I also ensured the proposed change was:  
+* Low risk (additive and backward compatible)
+* Incremental (teams could adopt it at their own pace)  
+
+Instead of forcing alignment, I facilitated discussions where teams could ask questions, raise concerns, and see how their input was incorporated. This helped build trust and ownership in the solution.  
+
+Finally, I confirmed alignment by summarizing the agreed approach, next steps, and ensuring there were no unresolved concerns before moving forward.  
+
+By making the process collaborative and data-driven, teams felt heard and were comfortable committing to the decision.  
+
+My goal wasn't just agreement, but ensuring everyone understood the **WHY** and felt confident in the decision.
 
 
 
