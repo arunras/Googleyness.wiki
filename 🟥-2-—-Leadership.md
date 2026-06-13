@@ -24,7 +24,7 @@ I also introduced them to concepts like:
 To make it practical, I paired with them on a refactoring of their feature and showed how we could improve **readability** and **maintainability** without changing **functionality**.  
 
 🏆 **Result:**  
-Over time, I saw a noticeable improvement in their coding style and design think. In subsequent tasks, they started structuring code more cleanly and asking better design-related questions.  
+Over time, I saw a noticeable improvement in their coding style and design thinking. In subsequent tasks, they started structuring code more cleanly and asking better design-related questions.  
 
 It also reduced the amount of reword needed in code reviews, and they became more confident working independently.  
 
