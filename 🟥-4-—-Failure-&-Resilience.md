@@ -253,7 +253,7 @@ The hardest part was not just the technical implementation—it was managing amb
 > * Depth (not just difficulty)
 > * Ambiguity
 > * Impact
-> * You thinking process
+> * Your thinking process
 
 ___
 
