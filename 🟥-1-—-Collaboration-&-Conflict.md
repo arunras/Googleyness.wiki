@@ -52,7 +52,7 @@ Additionally, the discussion helped us align better on the principle of balancin
 
 ___
 
-# 3. Disagreement in design discussions?
+# 3 — Disagreement in design discussions?
 
 > ❓ How do you handle disagreement in design discussions?
 
