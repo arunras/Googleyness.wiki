@@ -1,4 +1,4 @@
-# Q1 — Mentored someone?
+# Q1—Mentored someone?
 > ❓ Tell me about a time you mentored someone?  
 
 Sure - one example that stands out is when I mentored a junior developer on our backend team who was new to Java and backend system design.  
