@@ -32,6 +32,8 @@ This has helped me avoid similar issue and deliver more predictable outcomes.
 
 This experience taught me that moving fast without alignment often creates more delay later, so I now invest early in clarity.
 
+---
+
 > [!TIP] 
 > 🧠 What interviewers are really testing  
 They want to see:
@@ -198,6 +200,8 @@ More importantly, this led to process improvements:
 
 This experience reinforced the important of validating not just performance improvements, but also correctness across all scenarios deploying to production.
 
+---
+
 > [!TIP]
 > 👉🏻 This is a **high-signal question**. They want to see:
 > * Ownership (no blame)
@@ -242,6 +246,8 @@ More importantly, it improved how we approached similar problems:
 
 The hardest part was not just the technical implementation—it was managing ambiguity while still delivering a scalable and maintainable solution.
 
+---
+
 > [!IMPORTANT]
 > 👉🏻 This is **high-bar question**—they're looking for:
 > * Depth (not just difficulty)
@@ -284,6 +290,7 @@ The **setback** helped me strengthen how I handle unclear requirements and reinf
 
 The key lesson for me was that **setbacks** often come from unvalidated assumptions, and the best recovery is combining fast correction with better upfront alignment.
 
+___
 
 
 
