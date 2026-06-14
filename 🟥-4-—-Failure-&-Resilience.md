@@ -124,9 +124,11 @@ Instead of jumping straight into full implementation, I:
 
 This actually improves overall delivery speed.
 
-____
+___
  
-# 2 — Describe a project that didn't go as planed?
+# 2 — Didn't go as planed? 
+> ❓ Describe a project that didn't go as planed?
+
 ⚠️ **Situation:**  
 I led the backend development for a Shipment Reporting capability in a Transportation Management System. The goal was to provide flexible reporting with filtering, aggregation, and different output formats for downstream users.
 
@@ -163,11 +165,10 @@ This experience helped me shift from focusing on execution speed to ensuring **a
 
 This experience reinforced that for ambiguous problems, investing early in alignment and iterative validation is critical to delivering the right solution efficiently.
 
-# 3 — Tell me about a mistake you made in production?
-👉🏻 This is a **high-signal question**. They want to see:
-* Ownership (no blame)
-* Calm handling under pressure
-* Prevention mechanisms
+___
+
+# 3 — Mistake in production?
+> ❓ Tell me about a mistake you made in production?
 
 ⚠️ **Situation:**  
 In one case, I was working on optimizing a backend service by updating a database query to improve performance for high-traffic API.
@@ -190,20 +191,23 @@ As soon as I noticed the issue, I:
 🏆 **Result:**  
 The rollback minimized user impact, and the corrected version was deployed safely afterward with improved performance and accuracy.
 
-More importantly, this let to process improvements:
+More importantly, this led to process improvements:
 * We added more comprehensive test cases for query edge cases
 * Strengthened code reviews for performance-related earlier
 * Improved monitoring to detect data inconsistencies earlier
 
 This experience reinforced the important of validating not just performance improvements, but also correctness across all scenarios deploying to production.
- 
 
-# 4 — What's the hardest problem you've faced?
-👉🏻 This is **high-bar question**—they're looking for:
-* Depth (not just difficulty)
-* Ambiguity
-* Impact
-* You thinking process
+> [!TIP]
+> 👉🏻 This is a **high-signal question**. They want to see:
+> * Ownership (no blame)
+> * Calm handling under pressure
+> * Prevention mechanisms
+
+___ 
+
+# 4 — Hardest problem?
+> ? What's the hardest problem you've faced?
 
 ⚠️ **Situation:**  
 One of the hardest problems I faced was designing a **flexible shipment reporting system** in a backend service where requirement were highly dynamic and not clearly defined upfront. Different stakeholders expected different reporting formats, filtering rules, and grouping logic, but there was not single agreed specification.
@@ -238,7 +242,17 @@ More importantly, it improved how we approached similar problems:
 
 The hardest part was not just the technical implementation—it was managing ambiguity while still delivering a scalable and maintainable solution.
 
-# 5 — Tell me about a time you had to recover from a setback?
+> [!IMPORTANT]
+> 👉🏻 This is **high-bar question**—they're looking for:
+> * Depth (not just difficulty)
+> * Ambiguity
+> * Impact
+> * You thinking process
+
+___
+
+# 5 — Recover from a setback?
+> Tell me about a time you had to recover from a setback?
 
 ⚠️ **Situation:**  
 I was working on a backend enhancement for a reporting feature in a Transportation Management System. We had a committed timeline, and I delivered the initial implementation based on the agreed requirements. However, during integration testing, we discovered that the solution did not fully meet stakeholder expectation due to missing edge cases in filtering and aggregation logic.
