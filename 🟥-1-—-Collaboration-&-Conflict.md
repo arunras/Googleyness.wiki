@@ -1,4 +1,4 @@
-# 1. Conflict with Manager?
+# 1: Conflict with Manager?
 
 > ❓ Describe a conflict with your manager and how you handled it?
 
@@ -20,7 +20,7 @@ We agreed on a hybrid approach—delivering a simplified version first while pla
 
 ___
 
-# 2. Disagreed with a teammate?
+# 2 — Disagreed with a teammate?
 
 >❓ Tell me about a time you disagreed with a teammate?
 
