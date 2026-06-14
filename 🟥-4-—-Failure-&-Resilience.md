@@ -1,11 +1,5 @@
-## 1. Tell me about a time you failed?
-🧠 What interviewers are really testing  
-They want to see:
-* Ownership (no blaming)
-* Self-awareness
-* Learning + behavior change
-* Ability to prevent future mistakes
-
+# Q1. Time you failed?
+> ❓ Tell me about a time you failed?  
 
 ⚠️ **Situation:**  
 Early in a project, I worked on implementing a Shipment Reports feature in a Transportation Management System. The requirements were not fully defined, especially around filtering logic and report structure, but I proceeded with implementation based on my assumptions to move quickly.
@@ -16,7 +10,7 @@ My goal was to deliver the feature on time while ensuring it met business needs.
 🚀 **Action (Failture):**  
 I implemented the reporting logic and data retrieval based on my interpretation of the requirements. However, when we demoed the feature, it didn't fully match stakeholder expectations—particularly around how data should be grouped and filtered.
 
-I realized that I had made assumptions instead of validating the requirement early. This let to rework and delayed delivery.
+I realized that I had made assumptions instead of validating the requirement early. This led to rework and delayed delivery.
 
 🚀 **Action (Recovery):**  
 I took ownership of the gap and immediately worked with stakeholders to:
@@ -27,7 +21,7 @@ I took ownership of the gap and immediately worked with stakeholders to:
 I then refactored the solution to match the clarified requirements and ensured we validated changes incrementally.
 
 🏆 **Result:**  
-The updated implementation me expectation, and we successfully delivered the feature. More importantly, we reduced further rework by aligning early.
+The updated implementation met expectation, and we successfully delivered the feature. More importantly, we reduced further rework by aligning early.
 
 From this experience, I changed how I approach ambiguous requirements:
 * I now validate assumptions early with stakeholders
@@ -38,57 +32,90 @@ This has helped me avoid similar issue and deliver more predictable outcomes.
 
 This experience taught me that moving fast without alignment often creates more delay later, so I now invest early in clarity.
 
-## 1.1. Follow UP : Tell me about a time you failed?
-🔁 1. Why didn't you clarify requirements earlier?
-⚠️ This is a trap question—they’re testing ownership.
+> [!TIP] 
+> 🧠 What interviewers are really testing  
+They want to see:
+> * Ownership (no blaming)
+> * Self-awareness
+> * Learning + behavior change
+> * Ability to prevent future mistakes
+
+---
+
+✅ **F1: Why didn't you clarify requirements earlier?**  
+> [!TIP]  
+> ⚠️ This is a trap question—they’re testing ownership.
 
 At the time, I prioritized speed and assumed the requirements were sufficient. In hindsight, that was a mistake—I should have recognized the ambiguity and clarified it early
 
 I learned that even under pressure, a small investment in clarification saves much more time later.
 
-🔁 2. What would you do differently now?
-Now I make sure to validate requirements early before implementation. I typically:
+---
+
+✅ **F2: What would you do differently now?**    
+
+Now I make sure to validate requirements early before implementation.  
+I typically:
 * Confirm edge cases and expected outputs with stakeholders
 * Define clear acceptance criteria
 * Shared a quick design or sample output before building the full solution
 
 This helps catch gaps early and avoid rework.
 
-🔁 3. How did you handle stakeholder expectations after the failure?
-I acknowledged the gap transparently and took ownership. I worked closely with stakeholders to:
+---
+
+✅ **F3: How did you handle stakeholder expectations after the failure?**  
+
+I acknowledged the gap transparently and took ownership.  
+I worked closely with stakeholders to:
 * Clarify expectations in detail
 * Align on what success looked like
 * Provide quick updates as we corrected the implementation
 
 This helped rebuild trust and ensured we were aligned moving forward.
 
-🔁 4. How did you prevent this from happening again?
-I changed my approach by:
+---
+
+✅ **F4: How did you prevent this from happening again?**  
+
+I changed my approach by:  
 * Always defining acceptance criteria upfront
-* Using early demos or prototypes fo rvalidation
+* Using early demos or prototypes for validation
 * Documenting assumptions and confirming them before implementation
 
 This significantly reduced rework in later projects.
 
-🔁 5. What was the impact of the failture?
+---
+
+✅ **F5: What was the impact of the failure?**  
+
 The main impact was rework and a slight delay in delivery, but we caught it early before release, so it didn't impact end users.
+It was a valuable lesson that improved how I handle ambiguous requirements going forward.
 
-I twas a valuable lesson that improved how I handle ambiguous requirements going forward.
+---
 
-🔁 6. Did this affect your team?
+✅ **F6: Did this affect your team?**  
+
 Yes, it created additional work for the team during reimplementation. That's why I took ownership of fixing it and improving the process so we could avoid similar issues in the future.
 
-🔁 7. What signals did you miss? 
-🔥 This is a high-bar question (Google/Amazon).   
+---
+
+✅ **F7: What signals did you miss?**  
+
+> 🔥 This is a high-bar question (Google/Amazon).  
+
 I missed signals like:
 * Incomplete requirements
 * Lack of clear acceptance criteria
-* Limited stakeholder validation before implementation
+* Limited stakeholder validation before implementation   
 
 Now I treat these as red flags and proactively address them early.
 
-🔁 How do you balance speed vs clarity now?
-I aim for fast alignment, not rushed execution.
+---
+
+✅ **How to you balance speed vs clarity now?**  
+
+I aim for fast alignment, not rushed execution.  
 
 Instead of jumping straight into full implementation, I:
 * Spend a small amount of time clarifying requirements
@@ -96,6 +123,8 @@ Instead of jumping straight into full implementation, I:
 * Then move fast with confidence
 
 This actually improves overall delivery speed.
+
+____
  
 ## 2. Describe a project that didn't go as planed?
 ⚠️ **Situation:**  
