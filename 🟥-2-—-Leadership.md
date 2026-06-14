@@ -32,7 +32,7 @@ For me, it was rewarding because I was able to help someone grow technically whi
 
 ___
 
-# 2 - Lead Project without Authority?
+# 2 — Lead Project without Authority?
 > ❓ Tell me about a time you led project without formal authority?
 
 Sure — one example that stands out is when I led an effort to refactor a legacy backend system to improve maintainability and scalability.
@@ -84,7 +84,7 @@ As a result, we were able to improve the codebase progressively without delaying
 
 ___
 
-# 3 - Influenced cross-team decision?
+# 3 — Influenced cross-team decision?
 > ❓ Describe a situation where you influenced cross-team decision?
 
 ⚠️ **Situation:**  
@@ -122,7 +122,7 @@ More importantly, it established a better contract between platform and consumer
 
 ___
 
-# 4 → Drive alignment across teams?
+# 4 — Drive alignment across teams?
 > ❓ Give me an example of when you drove alignment across teams?  
 
 Sure - one example was when I drove alignment between the Platform team and multiple consumer teams around improving how we handled inbound file processing in our system.
@@ -185,7 +185,7 @@ My goal wasn't just agreement, but ensuring everyone understood the **WHY** and 
 
 ___
 
-# 5 → People don't agree with your direction?
+# 5 — People don't agree with your direction?
 > ❓ How to you handle situation where people don't agree with your direction?  
 
 When people don't agree with my direction, I treat it as a signal that either the trade-offs are not clear or we're optimizing for different priorities. My goal is not to convince immediately, but to reach the best decision for the system.  
