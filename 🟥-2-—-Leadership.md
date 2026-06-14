@@ -84,7 +84,7 @@ As a result, we were able to improve the codebase progressively without delaying
 
 ___
 
-# Q3: Influenced cross-team decision?
+# Q3—Influenced cross-team decision?
 > ❓ Describe a situation where you influenced cross-team decision?
 
 ⚠️ **Situation:**  
@@ -122,7 +122,7 @@ More importantly, it established a better contract between platform and consumer
 
 ___
 
-# Q4: Drive alignment across teams?
+# Q4—Drive alignment across teams?
 > ❓ Give me an example of when you drove alignment across teams?  
 
 Sure - one example was when I drove alignment between the Platform team and multiple consumer teams around improving how we handled inbound file processing in our system.
@@ -185,7 +185,7 @@ My goal wasn't just agreement, but ensuring everyone understood the **WHY** and 
 
 ___
 
-# Q5: People don't agree with your direction?
+# Q5—People don't agree with your direction?
 > ❓ How to you handle situation where people don't agree with your direction?  
 
 When people don't agree with my direction, I treat it as a signal that either the trade-offs are not clear or we're optimizing for different priorities. My goal is not to convince immediately, but to reach the best decision for the system.  
