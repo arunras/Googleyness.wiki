@@ -1,4 +1,4 @@
-# Q1: Mentored someone?
+# Q1 — Mentored someone?
 > ❓ Tell me about a time you mentored someone?  
 
 Sure - one example that stands out is when I mentored a junior developer on our backend team who was new to Java and backend system design.  
@@ -32,7 +32,7 @@ For me, it was rewarding because I was able to help someone grow technically whi
 
 ___
 
-# Q2: Lead Project without Authority?
+# Q2 — Lead Project without Authority?
 > ❓ Tell me about a time you led project without formal authority?
 
 Sure — one example that stands out is when I led an effort to refactor a legacy backend system to improve maintainability and scalability.
