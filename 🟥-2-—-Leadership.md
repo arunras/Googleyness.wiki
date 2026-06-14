@@ -122,24 +122,7 @@ More importantly, it established a better contract between platform and consumer
 
 ___
 
-# 4. People don't agree with your direction?
-> ❓ How to you handle situation where people don't agree with your direction?  
-
-When people don't agree with my direction, I treat it as a signal that either the trade-offs are not clear or we're optimizing for different priorities. My goal is not to convince immediately, but to reach the best decision for the system.  
-
-**First**, I made sure I fully understand their concerns. I asked questions to clarify what they are optimizing for - whether it's delivery speed, simplicity, performance, or maintainability. This helps ensure the disagreement is about the same problem, not different assumptions.  
-
-**Then**, I shift the conversation from opinions to **data-driven** and **trad-offs**. I try to bring objective inputs such as performance impact, scalability implications, or design complexity. If it's a backend scenario I may loo at things like **query execution plans, latency, or system load** to ground the discussion.  
-
-If there are still multiple valid approaches, I propose a structured comparison or small experiment, so we can validate assumptions instead of debating them.  
-
-At the same time, I stay open to changing my own view if I realize their approach is better after evaluating the trade-offs, I adopt it.  
-
-Ultimately, if a decision is made even if it's not my preferred option. I full commit to it and focus on making it successfully. My priority is always the best outcome for the team and system, not being right.
-
-___
-
-# 5. Drive alignment across teams?
+# 4. Drive alignment across teams?
 > ❓ Give me an example of when you drove alignment across teams?  
 
 Sure - one example was when I drove alignment between the Platform team and multiple consumer teams around improving how we handled inbound file processing in our system.
@@ -199,6 +182,25 @@ Finally, I confirmed alignment by summarizing the agreed approach, next steps, a
 By making the process collaborative and data-driven, teams felt heard and were comfortable committing to the decision.  
 
 My goal wasn't just agreement, but ensuring everyone understood the **WHY** and felt confident in the decision.
+
+___
+
+# 5. People don't agree with your direction?
+> ❓ How to you handle situation where people don't agree with your direction?  
+
+When people don't agree with my direction, I treat it as a signal that either the trade-offs are not clear or we're optimizing for different priorities. My goal is not to convince immediately, but to reach the best decision for the system.  
+
+**First**, I made sure I fully understand their concerns. I asked questions to clarify what they are optimizing for - whether it's delivery speed, simplicity, performance, or maintainability. This helps ensure the disagreement is about the same problem, not different assumptions.  
+
+**Then**, I shift the conversation from opinions to **data-driven** and **trad-offs**. I try to bring objective inputs such as performance impact, scalability implications, or design complexity. If it's a backend scenario I may loo at things like **query execution plans, latency, or system load** to ground the discussion.  
+
+If there are still multiple valid approaches, I propose a structured comparison or small experiment, so we can validate assumptions instead of debating them.  
+
+At the same time, I stay open to changing my own view if I realize their approach is better after evaluating the trade-offs, I adopt it.  
+
+Ultimately, if a decision is made even if it's not my preferred option. I full commit to it and focus on making it successfully. My priority is always the best outcome for the team and system, not being right.
+
+___
 
 
 
