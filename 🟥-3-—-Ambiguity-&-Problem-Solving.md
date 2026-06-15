@@ -50,32 +50,6 @@ Finally, I make sure to communicate clearly and keep stakeholders aligned, espec
 
 Overall, my approach is to turn an unclear problem into a series of small, solvable steps, using data and collaboration to move forward with confidence.
 
-## 3.1 Story-1: [Version] Describe a time you had to make a decision with incomplete data?
-Sure — one example that stands out is when I was designing a solution to handle multiple versions of inbound files in backend system.
-
-⚠️ **Situation:**  
-At the time, the requirements were unclear. We knew that files would have different versions with slightly different formats, but we didn't have complete visibility into future versions or a fully defined contract from the Platform team. We had to move forward without knowing how many versions we would need to support or how frequently they would change.
-
-🎯 **Task:**  
-My responsibility was to design a solution that would work for current requirements while being flexible enough to handle unknown future changes.
-
-🚀 **Action:**  
-Since I didn't have complete data, I focused on making it safe, extensible decision.
-
-I : 
-* Identify what was certain (existing file formats and common fields) vs uncertain (future versions and schema changes)
-* Evaluated multiple approaches, including hardcoding logic per version vs building a more extensible design
-* Decided to implement **Template Design pattern**, where shared logic was centralized and version-specific behavior could be extended cleanly
-
-I also pushed for exposing version metadata in the interface, even though it wasn't initially available, to make the design more robust.
-
-🏆 **Result:**  
-The solution worked well for existing versions and allowed us to onboard new versions with minimal effort and no major redesign. It reduced duplication and improved maintainability despite the initial lack of clarity.
-
-More importantly, we were able to move forward confidently without waiting for perfect information, while still minimizing long-term risk.
-
-I try to avoid over-optimizing for unknowns, but design in a way that adapts easily as more information becomes available.
-
 ## 2.2 Story-2: [Production] How do you approach problems with no clear solution?
 Sure — another example was when we faced a production performance issue in a backend service under increased load.
 
@@ -215,6 +189,31 @@ Instead, I handle it in a controlled and safe way:
 
 So rather than defaulting to v1, the goal is to fail safely or handle gracefully depending on compatibility, ensuring we never process data incorrectly.
 
+## 3.1 Story-1: [Version] Describe a time you had to make a decision with incomplete data?
+Sure — one example that stands out is when I was designing a solution to handle multiple versions of inbound files in backend system.
+
+⚠️ **Situation:**  
+At the time, the requirements were unclear. We knew that files would have different versions with slightly different formats, but we didn't have complete visibility into future versions or a fully defined contract from the Platform team. We had to move forward without knowing how many versions we would need to support or how frequently they would change.
+
+🎯 **Task:**  
+My responsibility was to design a solution that would work for current requirements while being flexible enough to handle unknown future changes.
+
+🚀 **Action:**  
+Since I didn't have complete data, I focused on making it safe, extensible decision.
+
+I : 
+* Identify what was certain (existing file formats and common fields) vs uncertain (future versions and schema changes)
+* Evaluated multiple approaches, including hardcoding logic per version vs building a more extensible design
+* Decided to implement **Template Design pattern**, where shared logic was centralized and version-specific behavior could be extended cleanly
+
+I also pushed for exposing version metadata in the interface, even though it wasn't initially available, to make the design more robust.
+
+🏆 **Result:**  
+The solution worked well for existing versions and allowed us to onboard new versions with minimal effort and no major redesign. It reduced duplication and improved maintainability despite the initial lack of clarity.
+
+More importantly, we were able to move forward confidently without waiting for perfect information, while still minimizing long-term risk.
+
+I try to avoid over-optimizing for unknowns, but design in a way that adapts easily as more information becomes available.
 
 ## 4. Tell me about a time you created structure out of chaos?
 
