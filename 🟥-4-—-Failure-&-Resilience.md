@@ -10,7 +10,7 @@ Early in a project, I worked on implementing a Shipment Reports feature in a Tra
 My goal was to deliver the feature on time while ensuring it met business needs.
 
 🚀 **Action (Failture):**  
-I implemented the reporting logic and data retrieval based on my interpretation of the requirements. However, when we demoed the feature, it didn't fully match stakeholder expectations—particularly around how data should be grouped and filtered.
+I implemented the reporting logic and data retrieval based on my interpretation of the requirements. However, when we demoed the feature, it didn't fully match stakeholder expectations—particularly around how data should be filtered and grouped.
 
 I realized that I had made assumptions instead of validating the requirement early. This led to rework and delayed delivery.
 
