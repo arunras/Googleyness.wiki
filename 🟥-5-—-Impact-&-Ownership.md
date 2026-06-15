@@ -1,4 +1,5 @@
-## 1. Tell me about your most impactful project?
+# 1 — Most impactful project?
+> ❓ Tell me about your most impactful project?
 
 One of my most impactful projects was leading the modernization of a legacy backend system written in C++ into a **Spring Boot-based microservices architecture**.
 
@@ -9,7 +10,7 @@ The legacy system had become a bottleneck—it was tightly coupled, difficult to
 My responsibility was to design and drive a migration strategy that would improve scalability and maintainability, while ensuring we didn't disrupt existing business operations.
 
 🚀 **ACTION:**  
-Instead of doing a risky full rewrite, I proposed an **incremental migration approach using the Strangler patter**.
+Instead of doing a risky full rewrite, I proposed an **incremental migration approach using the Strangler pattern**.
 * I defined clear **service boundaries based on business domains**
 * Built new **Spring Boot microservices** with well-defined APIs
 * Gradually routed functionality from the legacy system to the new services
@@ -32,17 +33,19 @@ The biggest impact wasn't just modernization the system, but enabling the team t
 
 *** 
 
-## 2. Tell me about a project you're most proud of? And why?
+# 2 — Proud project?
+> ❓ Tell me about a project you're most proud of? And why?
+
 One project I'm particularly proud of is designing a scalable solution for handling **inbound file versioning** in a backend system.
 
 ⚠️ **SITUATION:**  
-We had multiple services processing inbound files with different versions and formats, but there was no consistent approach to handle version differences. Each team implemented their own logic, which let to duplication code, inconsistent behavior, and increasing maintenance overhead.
+We had multiple services processing inbound files with different versions and formats, but there was no consistent approach to handle version differences. Each team implemented their own logic, which led to duplication code, inconsistent behavior, and increasing maintenance overhead.
 
 🎯 **TASK:**  
 I took ownership of designing a solution that could handle evolving file versions in a clean scalable and maintainable way across teams.
 
 🚀 **ACTION:**  
-I started by analyzing existing implementations and identifying the root problem—version handling was implicit and inconsistent.
+I started by analyzing existing implementations and identifying the root problem — version handling was implicit and inconsistent.
 
 To address this:
 * I worked with the Platform team to introduce **explicit version metadata** in the interface, so version handling became a clear contract
@@ -57,18 +60,20 @@ This significantly improved the system:
 * Improved overall maintainability and consistency
 
 **Why I'm found of it:**  
-I'm proud of this project because it wen beyond solving a local problem—it created a **scalable pattern that multiple teams could adopt.**
+I'm proud of this project because it went beyond solving a local problem — it created a **scalable pattern that multiple teams could adopt.**
 
-It required not just technical design, but also **influencing cross-team decisions and driving alignment**, which had a lasting impact on how e handled versioned data going forward.
+It required not just technical design, but also **influencing cross-team decisions and driving alignment**, which had a lasting impact on how we handled versioned data going forward.
 
 🔥 Strong closing line:
 > It's a project I'm proud of because it turned a fragmented, error-prone approach into a clean, scalable system that improved both developer experience and long-term maintainability.
+
+---
 
 🔄 **FOLLOW UP**  
 
 🔍 **Design & Architecture**
 
-**1. Why did you choose to include explicit version metadata?**  
+✅ **F1: Why did you choose to include explicit version metadata?**  
 
 Without explicit version metadata, consumers had to infer versions from payload structure, which was brittle and error-prone.
 
@@ -77,10 +82,13 @@ By introducing version metadata:
 * Eliminated ambiguity in parsing
 * Made the system easier to extend for future version
 
-If shifted version handling from implicit logic to a **clear interface contract**.
+It shifted version handling from implicit logic to a **clear interface contract**.
 
-**2. Why use Template Method pattern? Any alternatives?**  
-I chose Template Method because:
+---
+
+✅ **F2: Why use Template Method pattern? Any alternatives?**  
+
+I chose Template Method pattern because:
 * There a **common processing flow** across all versions
 * Only certain steps varied by version
 
@@ -92,9 +100,12 @@ Alternatives I considered:
 * Strategy pattern → good for runtime flexibility, but added complexity for our use case
 * If-else branching → simpler initially, but not scalable as version grow
 
-Templated Method gave the best balance of **structure and extensibility**.
+Template Method gave the best balance of **structure and extensibility**.
 
-**3. How did you design for future versions?**  
+---
+
+✅ **F3: How did you design for future versions?**  
+
 I designed the system to be **open for extension:**
 * New versions only required adding a new implementation class
 * No changes needed in existing logic
@@ -102,9 +113,11 @@ I designed the system to be **open for extension:**
 
 This ensured we could onboard new versions with minimal risk and no regression.
 
+---
+
 🤝 **Compatibility & Evolution**  
 
-**4. How did you ensure backward compatibility?**
+✅ **F4: How did you ensure backward compatibility?**
 
 I ensured backward compatibility by:
 * Keeping existing version logic unchanged
@@ -113,7 +126,9 @@ I ensured backward compatibility by:
 
 This allowed a smooth transition without forcing all consumers to upgrade at once.
 
-**5. What happens if a new version is introduced but not supported yet?**  
+---
+
+✅ **F5: What happens if a new version is introduced but not supported yet?**  
 
 I handled this safely:
 * Detected unknown versions explicitly
@@ -122,10 +137,11 @@ I handled this safely:
 
 We avoided silently defaulting to another version to prevent incorrect processing.
 
+---
 
 ⚙️ **Scalability & Performance**  
 
-**6. Did this design impact performance?**  
+✅ **F6: Did this design impact performance?**  
 
 The design added minimal overhead since version selection is a lightweight operation.
 
@@ -134,7 +150,7 @@ In fact, it improved performance indirectly by:
 * Reducing complexity in condition checks
 * Making processing more predicable and efficient
 
-**7. How does this scale with many versions?**  
+✅ **F7: How does this scale with many versions?**  
 
 It scales well because:
 * Each version is isolated in its own implementation
@@ -143,9 +159,11 @@ It scales well because:
 
 The system grows linearly without becoming harder to maintain.
 
+---
+
 🤝 **Collaboration & Influence**  
 
-**8. How did you convince other teams to adopt your approach?**  
+✅ **F8: How did you convince other teams to adopt your approach?**  
 
 I focused on demonstrating value:
 * Highlighted pain points like duplication and inconsistency
@@ -154,7 +172,9 @@ I focused on demonstrating value:
 
 I also made adoption easy by providing examples and ensuring backward compatibility.
 
-**9. What pushback did you get?**  
+---
+
+✅ **F9: What pushback did you get?**  
 
 Some teams were concerned about:
 * Adding version metadata to the interface
@@ -165,10 +185,12 @@ I addressed this by:
 * Ensuring minimal disruption
 * Supporting incremental adoption
 
+---
 
 ⚖️ **Trade-offs & Alternatives**  
 
-**10. Why not handle versioning entirely on the consumer side?**  
+✅ **F10: Why not handle versioning entirely on the consumer side?**  
+
 That approach leads to:
 * Duplicate logic across services
 * Inconsistent handling
@@ -176,7 +198,9 @@ That approach leads to:
 
 By pushing version metadata to the platform layer, we created a **single source of truth**, reducing duplication and improving consistency.
 
-**11. What trade-offs did you make?**  
+---
+
+✅ **F11: What trade-offs did you make?**  
 
 The main trade-off was introducing additional structure upfront, which required some coordination across teams.
 
@@ -185,9 +209,12 @@ However, this paid off by:
 * Improving maintainability
 * Making future changes much easier
 
+---
+
 🧠 **Reflection & Improvement**  
 
-**12. What would you do differently?**  
+✅ **F12: What would you do differently?**  
+
 I would introduce version standards earlier to avoid initial fragmentation.
 I would also:
 * Define guidelines upfront
@@ -197,12 +224,13 @@ This would reduce the need for refactoring later.
 
 ***
 
-## 3. Tell me about a time you went above you responsibilities?
+# 3 — Went above responsibilities?
+> ❓ Tell me about a time you went above your responsibilities?
 
-One example that stands out is when I worked on handling **inbound file versioning** across multiple backend services.
+One example that stands out was when I worked on handling **inbound file versioning** across multiple backend services.
 
 ⚠️ **SITUATION:**  
-Initially, my responsibility was limited to implementing version handling with my own service. However, I noticed that different teams were handling file versions inconsistently—each service had its own logic, which let to duplicated code, inconsistent behavior, and growing maintenance complexity.
+Initially, my responsibility was limited to implementing version handling with my own service. However, I noticed that different teams were handling file versions inconsistently — each service had its own logic, which led to duplicated code, inconsistent behavior, and growing maintenance complexity.
 
 🎯 **TASK:**  NA
 
@@ -230,11 +258,13 @@ I believe going above responsibilities means not just solving your immediate tas
 
 *** 
 
-## 4. Tell me about a time you improved a system or process?
-One example that stands out is when I improved how out team handled **feature development and requirement clarity** in backend projects.
+# 4 — Improved a system or process?
+> ❓ Tell me about a time you improved a system or process?
+
+One example that stands out was when I improved how our team handled **feature development and requirement clarity** in backend projects.
 
 ⚠️ **SITUATION:**  
-I noticed a recurring issue where we had **rework and delays** because requirements were not clearly defined upfront. Engineers start implementation based on assumptions, and during later stages—like QA or stakeholder review—we're discover gaps or mismatches.
+I noticed a recurring issue where we had **rework and delays** because requirements were not clearly defined upfront. Engineers start implementation based on assumptions, and during later stages—like QA or stakeholder review—we discovered gaps or mismatches.
 
 🎯 **TASK:**  
 Although this wasn't formally assigned to me, I took ownership of improving the development process to reduce inefficiencies and improve delivery predicability.
@@ -262,16 +292,17 @@ This had a measurable impact:
 Over time, these practices became part of how the team approached development.
 
 🔥 **Strong closing line:**  
-> the key impact was shifting the team from reactive fixes to proactive alignment, which made out delivery both faster and more reliable.
+> The key impact was shifting the team from reactive fixes to proactive alignment, which made our delivery both faster and more reliable.
 
 ***
 
-## 5. How have you increased efficiency in your team?
+# 5 — Increased efficiency?
+> ❓ How have you increased efficiency in your team?
 
 One of the key ways I increased efficiency in my team was by improving how we handled **requirements and feature development**, based on lesson learned from a project.
 
 ⚠️ **SITUATION:**  
-While working on a **Shipment Reporting feature**, we experienced delays and rework because requirements were not clearly defined upfront. Engineers, including myself, were making assumptions, which let to misalignment discovered later in QA or stakeholder reviews.
+While working on a **Shipment Reporting feature**, we experienced delays and rework because requirements were not clearly defined upfront. Engineers, including myself, were making assumptions, which led to misalignment discovered later in QA or stakeholder reviews.
 
 🎯 **TASK:**  
 I realized this wasn't a one-off issue but a recurring pattern affecting team efficiency. I took ownership to improve how we approached development to reduce rework and improve delivery speed.
@@ -291,22 +322,23 @@ I led by example on my own work and gradually influenced the team to adopt these
 
 🏆 **RESULT:**  
 This significantly improved team efficiency:
-* Reduced rework and back-and-froth cycles
+* Reduced rework and back-and-forth cycles
 * Faster development cycles due to fewer late-stage changes
 * Improved predicability in delivery timelines
 * Better alignment between engineering and stakeholders
 
 ✅ **Reflection (senior-level signal):**  
-I learned that a big part of engineering efficiency isn't just writing better code—it's improving how we define and validate work upfront.
+I learned that a big part of engineering efficiency isn't just writing better code — it's improving how we define and validate work upfront.
 
 ***
 
-## 6. Tell me about a time you took initiative?
+# 6 — Took initiative?
+> ❓ Tell me about a time you took initiative?
 
-One example that stands out is when I took initiative to improve system handled **inbound file versioning** across multiple services.
+One example that stands out is when I took initiative to improve system handled **Inbound File Versioning** across multiple services.
 
 ⚠️ **SITUATION:**  
-My original responsibility was to implement version handling for inbound files within my own service. However, I noticed that different teams were handling file versions inconsistently—each service had its own logic, leading to duplicated code, inconsistent behavior, and increasing maintenance complexity.
+My original responsibility was to implement version handling for inbound files within my own service. However, I noticed that different teams were handling file versions inconsistently — each service had its own logic, leading to duplicated code, inconsistent behavior, and increasing maintenance complexity.
 
 🎯 **TASK:**  
 Although it wasn't formally my responsibility, I saw an opportunity to address this at a system level rather than just solving it locally.
@@ -333,7 +365,7 @@ This experience reinforced for me that taking initiative isn't just about comple
 🔥 **Strong closing line:**  
 > By stepping beyond my immediate responsibility, I was able to turn a localized issue into a scalable solution with cross-team impact.
 
-
+***
 
 
 
