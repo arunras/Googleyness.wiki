@@ -1,6 +1,31 @@
+# ✅ GM
+> 1 — Why GM ❓
+
+I'm excited about General Motors because it's transforming into a software-defined vehicle company. The challenges around connected platforms, cloud services, and large-scale distributed systems align well with my experience building scalable backend systems.  
+
+I'm also passionate about contributing to the future of mobility, especially technologies that can improve safety and reliability for millions of drivers. The opportunity to work on software that has both technical complexity and real-world impact is very motivating to me.
+
+---
+
+> 2 — Which of GM's vehicle brands interest you the most ❓  
+
+From a product perspective, I'm also impressed by the progress GM has made with its EV portfolio, especially the **Cadillac LYRIQ**. But what excites me even more is the underlying technology platform and the opportunity to contribute to the software powering future mobility.
+
+---
+
+> 3 — What future mobility initiative interest you the most ❓  
+
+What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems. As a backend engineer, I'm excited by the challenge of building highly scalable, reliable, and secure systems that can process data from millions of vehicles and enable features that improve safety and the driving experience. I find it motivating that the software we build can have a direct impact on the future of transportation and the safety of millions of people.
+
+
+
+
+
+***
+
 # ✅ Why Google?
 
-> Why do you want to work at Google?
+> Why do you want to work at Google❓ 
 
 🔥 **Strong 45-Second Version**  
 
