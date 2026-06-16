@@ -12,7 +12,9 @@ I'm also passionate about contributing to the future of mobility, especially tec
 
 > 2 — What future mobility initiative interest you the most ❓  
 
-What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems. As a backend engineer, I'm excited by the challenge of building highly scalable, reliable, and secure systems that can process data from millions of vehicles and enable features that improve safety and the driving experience. I find it motivating that the software we build can have a direct impact on the future of transportation and the safety of millions of people.
+What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems.  
+
+As a backend engineer, I'm excited by the challenge of building highly scalable, reliable, and secure systems that can process data from millions of vehicles and enable features that improve safety and the driving experience. I find it motivating that the software we build can have a direct impact on the future of transportation and the safety of millions of people.
 
 ---
 
