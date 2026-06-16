@@ -2,7 +2,7 @@
 
 🚀 **1. The Fit and why GM?**
 
-> 1 — Why GM ❓
+✅ **1 — Why GM ❓**  
 
 I'm excited about General Motors because it's transforming into a software-defined vehicle company. The challenges around connected platforms, cloud services, and large-scale distributed systems align well with my experience building scalable backend systems.  
 
@@ -10,7 +10,7 @@ I'm also passionate about contributing to the future of mobility, especially tec
 
 ---
 
-> 2 — What future mobility initiative interest you the most ❓  
+✅ **2 — What future mobility initiative interest you the most ❓**  
 
 What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems.  
 
@@ -18,7 +18,7 @@ As a backend engineer, I'm excited by the challenge of building highly scalable,
 
 ---
 
-> 3 — Which of GM's vehicle brands interest you the most ❓  
+✅ **3 — Which of GM's vehicle brands interest you the most ❓**  
 
 From a product perspective, I'm also impressed by the progress GM has made with its EV portfolio, especially the **Cadillac LYRIQ**. But what excites me even more is the underlying technology platform and the opportunity to contribute to the software powering future mobility.
 
@@ -26,15 +26,15 @@ From a product perspective, I'm also impressed by the progress GM has made with 
 
 💰 **3. Logistical & Foundational Screeners**  
 
-> 1 - What are you salary expectations for this role ❓  
+✅ **1 - What are your salary expectations for this role ❓**  
 
 **Safe Answer:**  
 
-I'm primarily focused on finding the right opportunity where I can contribute and continue to grow. That said, I'm looking for a compensation package that's competitive with the market and reflects my experience and the responsibility of the role. I'm open to discussing the specific number once I learn more about the position and the overall package.  
+I'm primarily focused on finding the right opportunity where I can contribute and continue to grow. That said, I'm looking for a compensation package that's competitive with the market, and reflects my experience and the responsibility of the role. I'm open to discussing the specific number once I learn more about the position and the overall package.  
 
 **If they Press for a Number**  
 
-Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **$180,000 to $220000**, depending on the responsibilities, location, and overall benefits package.
+Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **$180K to $220K**, depending on the responsibilities, location, and overall benefits package.
 
 > [!TIP]
 > As a **Senior Software Engineer** role, **avoid** giving a single number too early unless you've already researched the range and know it's competitive.  
@@ -42,7 +42,7 @@ Based on my experience and the market for **Senior Software Engineer** role, I'm
 
 ---
 
-> If offered, what is your earliest available start data ❓  
+✅ **2. If offered, what is your earliest available start data ❓**  
 
 I would need to provide my current employer with a two-week notice, so my earliest start date would be approximately two weeks after accepting the offer. However, I'm flexible and can coordinate based on GM's hiring timeline. 
 
