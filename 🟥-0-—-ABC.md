@@ -10,15 +10,15 @@ I'm also passionate about contributing to the future of mobility, especially tec
 
 ---
 
-> 2 — Which of GM's vehicle brands interest you the most ❓  
+> 2 — What future mobility initiative interest you the most ❓  
 
-From a product perspective, I'm also impressed by the progress GM has made with its EV portfolio, especially the **Cadillac LYRIQ**. But what excites me even more is the underlying technology platform and the opportunity to contribute to the software powering future mobility.
+What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems. As a backend engineer, I'm excited by the challenge of building highly scalable, reliable, and secure systems that can process data from millions of vehicles and enable features that improve safety and the driving experience. I find it motivating that the software we build can have a direct impact on the future of transportation and the safety of millions of people.
 
 ---
 
-> 3 — What future mobility initiative interest you the most ❓  
+> 3 — Which of GM's vehicle brands interest you the most ❓  
 
-What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems. As a backend engineer, I'm excited by the challenge of building highly scalable, reliable, and secure systems that can process data from millions of vehicles and enable features that improve safety and the driving experience. I find it motivating that the software we build can have a direct impact on the future of transportation and the safety of millions of people.
+From a product perspective, I'm also impressed by the progress GM has made with its EV portfolio, especially the **Cadillac LYRIQ**. But what excites me even more is the underlying technology platform and the opportunity to contribute to the software powering future mobility.
 
 ---
 
