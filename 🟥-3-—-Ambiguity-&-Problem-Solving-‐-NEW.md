@@ -194,3 +194,149 @@ The project reinforced that when information is incomplete, it's often better to
 > This is a classic **Google behavioral question.** They want to see whether you can mek progress despite uncertainty, not whether you always have perfect information.  
 > 
 > Your **Shipment Reporting story** works very well because requirements were evolving and you had to make decisions before having all the answers.
+
+***
+
+# 4 — Prioritize tasks?
+> ❓ How do you prioritize when everything seems urgent?
+
+When everything seems urgent, I focus on separating **what is truly critical from what is just perceived as urgent, and then prioritize based on impact and risk.**  
+
+First, I quickly assess **business impact and user impact:**
+* What is affecting production or customers right now?
+* What could cause data loss, downtime, or major performance issues?
+Those items get immediate attention.
+
+Second, I evaluate **risk and dependencies:**  
+* What issues could escalate if not addressed soon?
+* Are there blockers impacting multiple teams or critical deliverable?
+
+This helps me identify work that has a broader impact beyond just one task.
+
+Third, I align with stakeholders to ensure we're prioritizing correctly. Sometimes everything feels urgent because of misalignment, so I make priorities visible and confirm what matter most.
+
+From an execution standpoint, I:
+* Break down work into smaller, actionable tasks
+* Focus on quick wins for high-impact issues
+* Defer or sequence lower-impact work
+
+If needed, I also **re-negotiate timelines or scope** to ensure we don't compromise quality by trying to do everything at once.
+
+For example, in a situation where we had both performance issues and feature deadlines, I prioritized stabilizing the system first, because it impacted users, while aligning with stakeholders to adjust timelines for lest critical work.
+
+Overall, my approach is to prioritize based on **impact, risk, and alignment**, not just urgency.
+
+---
+
+**Example**  
+
+⚠️ **Situation:**  
+We had three competing urgent priorities: a **production performance** issue, a **feature release** nearing deadline, and a **request to support** a new file version in our processing pipeline. Different stakeholders had different views on urgency.  
+
+🎯 **Task:**  
+My role was to help the team prioritize effectively and ensure we aligned across teams without conflicting execution paths.  
+
+🚀 **Action:**  
+I facilitated discussions across teams to bring clarity to the situation. I broke down each item in terms of **impact, risk, and dependencies**. We aligned that the production issue had the highest priority due to direct user impact, while the feature and new file version support could be sequenced safely.  
+
+Once alignment was achieved, I coordinated execution with the team to address the production issue first by optimizing database queries and improving caching. I kept stakeholders updated continuously and worked with them to adjust timelines for feature and plan version support in smaller incremental steps.  
+
+🏆 **Result:**  
+We stabilized the system quickly, reduced latency, and ensured all teams were aligned on execution priorities. The feature and version support were delivered in a structured way without conflicts or disruption. 
+
+✅ **What I Learned:**  
+I've learned that prioritization is not about doing more things. It's about making deliberate trade-offs, and ensuring the team is focused on the work that creates the most value.  
+
+🔥 **Strong Closing Line:**  
+> When everything is urgent, I focus on **impact, risk, and dependencies**. Usually once those are clear, the priorities become much easier to determine.
+
+---
+
+**Google Follow-Up Questions You May Get**  
+
+✅ **F1: What if two stakeholders disagree on priorities?**  
+
+> I focus on business impact, data, dependencies, and organizational goals rather than individual preferences. If needed, I bring stakeholders together to make trade-offs explicit.  
+
+✅ **F2: What if your manager disagree with your prioritization?**  
+
+> I would present my reasoning, listen to additional context, and adjust if new information changes the decision.  
+
+✅ **F3: Have you ever prioritized incorrectly?**  
+
+> Yes. Early in my career I sometimes focused on the most visible request rather than the highest-impact work. That taught me to evaluate business impact and dependencies more systematically.  
+
+✅ **F4: What comes first: feature delivery or production issues?**  
+
+> Generally production issues affecting customers or business operations, because reliability is a prerequisite for delivering new value.
+
+
+⭐ This answer signals **senior-engineer judgment**, which is exactly what Google, Tesla, and other top companies look for.
+
+---
+
+> [!TIP]
+> This question is really about **judgment and decision-making**, not task management.  
+> A strong answer should show:  
+> * You don't simply react to whoever shouts loudest.
+> * You use a framework.
+> * You communicate trade-offs.
+> * You align with business impact.
+
+***
+
+# 5 — Structure Chaos?
+> ❓ Tell me about a time you created structure out of chaos?  
+
+⚠️ **Situation:**  
+In my current role, we had a situation where multiple services processing **Inbound Files from external partners**, but there was no consistent structure for handling different file versions.  
+
+Each team had built their own approach over time: 
+* Different versioning logic
+* Different assumptions about backward compatibility
+* No unified standard for how new file formats should be introduced  
+
+As a result, the system became fragmented and difficult to maintain. Onboarding a enw file format required understanding multiple inconsistent implementations.  
+
+🎯 **Task:e**  
+I was responsible for helping improve this system so that we could:  
+* Reduce duplication across services
+* Make version handling consistent
+* Ensure the system could scale as more file formats were introduced  
+
+The challenge was that there was no existing structure or agreed-upon standard.  
+
+🚀 **Action:**  
+I approached this by first trying to bring **clarity to the chaos:**  
+* I analyzed how each team was currently handling file versions and documented the differences.
+* I identified common patterns and extracted a baseline approach that could work across services.
+* I proposed introducing a **standardized versioning model** with explicit version metadata and a version-aware processing flow.
+* Instead of enforcing a big-bang change, I designed a **migration path** so that teams could adopt the standard incrementally.
+* I worked closely with different teams to align the design and address concerns around flexibility and ownership.  
+
+🏆 **Result:**  
+We moved from a fragmented system to a **consistent and structured versioning approach** across services.  
+
+This led to:  
+* A clear standard for introducing new file versions.
+* Reduced duplication of logic across services.
+* Improved consistency
+* Easier onboarding of new file formats
+* Better long-term maintainability  
+
+✅ **What I Learned:**  
+What initially looked like a technical problem was actually a lack of shared structure. Once we aligned on a common model and introduced clear boundaries, the system became much easier to reason about and evolve.  
+
+🔥 **Strong Google-Style Closing**  
+> For me, creating out of chaos means first understanding existing complexity, identifying patterns, and then introducing a simple but scalable framework that teams can align on.  
+
+---
+
+> [!TIP]
+> ⭐ Why this answer is strong  
+> * Shows **system thinking**  
+> * Demonstrates **leadership without authority**
+> * Highlights **cross-team alignment**
+> * Very strong for **Google L5 expectations**
+
+***
