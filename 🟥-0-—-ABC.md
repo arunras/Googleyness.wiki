@@ -34,7 +34,7 @@ I'm primarily focused on finding the right opportunity where I can contribute an
 
 **If they Press for a Number**  
 
-Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **180,000 to $220000**, depending on the responsibilities, location, and overall benefits package.
+Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **$180,000 to $220000**, depending on the responsibilities, location, and overall benefits package.
 
 > [!TIP]
 > As a **Senior Software Engineer** role, **avoid** giving a single number too early unless you've already researched the range and know it's competitive.  
