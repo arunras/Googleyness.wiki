@@ -1,4 +1,4 @@
-# 1. Why should we hire you?
+# 1 — Why should we hire you?
 > [!TIP]
 > This question is about clearly connecting **your strengths -> their needs -> impact**.
 
@@ -26,7 +26,7 @@ I'm confident I can contribute quickly and help build systems that are reliable,
 > * Maintains **strong narrative flow**
 > * Builds **credibility**
 
-# 2. Why should we NOT hire you?
+# 2 — Why should we NOT hire you?
 > [!TIP]
 > This is a **trap question**-they're not looking for real disqualifier. They want to see **self-awareness, honesty, and how you manage trade-offs** without raising red flags. 
 
@@ -64,7 +64,7 @@ You can also say:
 * "I lack experience in core areas"
 * "Anything that questions your **core competence**"
 
-# 3. What are your strengths and weaknesses?
+# 3 — What are your strengths and weaknesses?
 > [!TIP]
 > Here's a **strong balanced answer**-clear, honest, and aligned with senior-level expectations.
 
@@ -106,3 +106,34 @@ This had helped me move faster and build more maintainable systems.
 
 ⚠️ **Weakness**  
 > I used to over-engineer early, but now I focus on simple, extensible solutions and validating requirements first.
+
+***
+
+# 4 — Leaving current job
+> ❓ Why do you want to leave your current job?  
+
+🔥 **Short Version (30 seconds)**  
+
+I've enjoyed my current role and learned a lot from building scalable backend systems and leading cross-team initiatives. At this point, I'm looking for my next growth opportunity - specifically working on larger-scale challenges, learning from strong engineering teams, and contributing to systems with broader impact. That's what excites me about this role.  
+
+✅ **Google Version**  
+
+I've had a great experience in my current role and have learned a lot. I've had opportunities to work on complex backend systems, lead cross-team initiatives, and solve challenging problems around scalability and maintainability.  
+
+At this stage of my career, I'm looking for an opportunity to work on **even larger-scale systems** and **more complex engineering challenges**. I'm particularly excited by environments where engineers collaborate across teams, tackle ambiguous problems, and make decisions that impact products at significant scale.  
+
+That's what makes this opportunity particularly appealing to me. I feel my experience positions me to contribute quickly, and I also see tremendous opportunities to continue growing as an engineer. 
+
+⭐ **Stronger Version For Google L5**  
+I've reach a point where I'm looking for problems that push me further technically and organizationally. I enjoy working on ambiguous, large-scale challenges that require both strong engineering and cross-team collaboration. While I've had valuable opportunities in my current role, this position offers the kind of scale, complexity, and learning environment that aligns with where I want to grow next.
+
+> [!TIP]
+> This is very common question, and you should avoid sounding negative about your current company, manager, or work.  
+> The best answer is to frame it as **moving toward something**, not **running away from something**  
+> Avoid saying  
+> ❌ I'm bored.  
+> ❌ There's no growth.  
+> ❌ I want a higher salary.  
+> ❌ I don't like management.  
+> ❌ I want to leave because of reorganization.  
+> Even if those are partly true, they can make interviews worry that you'll leave their company for similar reasons.
