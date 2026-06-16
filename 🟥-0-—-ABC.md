@@ -23,9 +23,9 @@ What interests me the most is GM's vision of software-defined vehicles and futur
 
 ***
 
-# ✅ Why Google?
+# ✅ Google
 
-> Why do you want to work at Google❓ 
+> 1 — Why do you want to work at Google❓ 
 
 🔥 **Strong 45-Second Version**  
 
@@ -64,9 +64,9 @@ Overall, I see Google as a place where I can both contribute my experience build
 
 ___
 
-# ✅ Why Tesla?
+# ✅ Tesla
 
-> Why do you want to work at Tesla?  
+> 1 — Why do you want to work at Tesla?  
 
 What excites me about **Tesla** is the opportunity to work on engineering problems that have a direct impact on the real world.  
 
