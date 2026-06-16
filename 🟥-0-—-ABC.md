@@ -1,4 +1,7 @@
 # ✅ GM
+
+🚀 **1. The Fit and why GM?**
+
 > 1 — Why GM ❓
 
 I'm excited about General Motors because it's transforming into a software-defined vehicle company. The challenges around connected platforms, cloud services, and large-scale distributed systems align well with my experience building scalable backend systems.  
@@ -17,8 +20,33 @@ From a product perspective, I'm also impressed by the progress GM has made with 
 
 What interests me the most is GM's vision of software-defined vehicles and future mobility technologies, particularly connected vehicle platforms and autonomous systems. As a backend engineer, I'm excited by the challenge of building highly scalable, reliable, and secure systems that can process data from millions of vehicles and enable features that improve safety and the driving experience. I find it motivating that the software we build can have a direct impact on the future of transportation and the safety of millions of people.
 
+---
+
+💰 **3. Logistical & Foundational Screeners**  
+
+> 1 - What are you salary expectations for this role ❓  
+
+**Safe Answer:**  
+
+I'm primarily focused on finding the right opportunity where I can contribute and continue to grow. That said, I'm looking for a compensation package that's competitive with the market and reflects my experience and the responsibility of the role. I'm open to discussing the specific number once I learn more about the position and the overall package.  
+
+**If they Press for a Number**  
+
+Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **180,000 to $220000**, depending on the responsibilities, location, and overall benefits package.
+
+> [!TIP]
+> As a **Senior Software Engineer** role, **avoid** giving a single number too early unless you've already researched the range and know it's competitive.  
+> If they press for a number: Since you have around 10 years of backend engineering experience and are interviewing for a Senior Software Engineer role, you could say **$180K to $220K**.
+
+---
+
+> If offered, what is your earliest available start data ❓  
+
+I would need to provide my current employer with a two-week notice, so my earliest start date would be approximately two weeks after accepting the offer. However, I'm flexible and can coordinate based on GM's hiring timeline. 
 
 
+**Collaborative Answer:**  
+> I can start about two weeks after accepting an offer. I want to ensure a smooth transition with my current team while also aligning with GM's onboarding needs. 
 
 
 ***
