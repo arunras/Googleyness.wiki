@@ -42,7 +42,7 @@ Based on my experience and the market for **Senior Software Engineer** role, I'm
 
 ---
 
-✅ **2. If offered, what is your earliest available start data ❓**  
+✅ **2. If offered, what is your earliest available start date ❓**  
 
 I would need to provide my current employer with a two-week notice, so my earliest start date would be approximately two weeks after accepting the offer. However, I'm flexible and can coordinate based on GM's hiring timeline. 
 
