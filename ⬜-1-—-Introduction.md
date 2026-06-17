@@ -3,7 +3,7 @@
 
 I'm a **Senior Software Engineer** with around **10 years** of experience, building **scalable backend system**, primarily using **Java**.  
 
-Current, I'm working at **Blue Yonder**, where I contribute to large-scale **supply chain application**, specifically in **Transportation** and **Warehouse** Management Systems.  
+Currently, I'm working at **Blue Yonder**, where I contribute to large-scale **supply chain application**, specifically in **Transportation** and **Warehouse** Management Systems.  
 I design and build **backend services** that support large-volume logistic operations. I've worked extensively on **system design**, **performance optimization**, and **integration**.  
 I'm also involving in improving code quality, mentoring engineers, and driving projects as both technical contributor and sometime in leadership role.  
 
@@ -19,7 +19,7 @@ I'm excited about this opportunity and the chance to bring my _technical experie
 
 I've worked on several _backend_ and _distributed systems_ projects, but three stands out.  
 
-**First**, I led an `Inbound File Versioning` initiative that standardized how multiple file formats and versions were processed across services while maintaining backward compatibility.  
+**First**, I led an `Inbound File Versioning` initiative that standardized how multiple file formats and versions were processed across services, while maintaining backward compatibility.  
 
 **Second**, I developed a `Shipment Reporting System` for Transportation Management System, where I had to balance _changing requirements_ and a _tight deadline_ and deliver incrementally.  
 
