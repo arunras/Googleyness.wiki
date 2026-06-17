@@ -1,4 +1,4 @@
-# ✅ About Yourself?  
+# ✅ About Yourself  
 > ❓ Tell me about yourself  
 
 I'm a **Senior Software Engineer** with around **10 years** of experience, building **scalable backend system**, primarily using **Java**.  
@@ -13,3 +13,18 @@ What I enjoy most is solving _complex engineering problems_, _working across tea
 I'm excited about this opportunity and the chance to bring my _technical experience_, and _collaborative approach_ to help solving _challenges_ your team is working on.  
 
 *** 
+
+# ✅ Projects
+> ❓ Tell me about your past projects  
+
+I've worked on several _backend_ and _distributed systems_ projects, but three stands out.  
+
+**First**, I led an `Inbound File Versioning` initiative that standardized how multiple file formats and versions were processed across services while maintaining backward compatibility.  
+
+**Second**, I developed a `Shipment Reporting System` for Transportation Management System, where I had to balance _changing requirements_ and a _tight deadline_ and deliver incrementally.  
+
+**Third**, I helped migrate a `Legacy C++ Application` to spring boot microservices, improving scalability and maintainability.  
+
+Across these projects, I've focused on _scalable backend design_, _cross-team collaboration_, and _solving complex technical problems_ in production environments.  
+
+***
