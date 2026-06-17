@@ -1,0 +1,15 @@
+# ✅ Phone Screen
+
+**Beginning:**  
+
+I'm doing well, thank you.
+I appreciate you taking the time speaking with me today and I'm excited to learn more about the opportunity.  
+
+**Ending:**  
+
+Thank you again for your time.
+I enjoyed our conversation and learning more about the role.
+I appreciate your insights and look forward to the next steps.
+
+> [!TIP]
+> This leave the recruiter with the impression that you're **professional, personable, and genuinely interested in the opportunity**.
