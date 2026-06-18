@@ -125,11 +125,23 @@ At this stage of my career, I'm looking for an opportunity to work on **even lar
 That's what makes this opportunity particularly appealing to me. I feel my experience positions me to contribute quickly, and I also see tremendous opportunities to continue growing as an engineer. 
 
 ⭐ **Stronger Version For Google L5**  
-I've reach a point where I'm looking for problems that push me further technically and organizationally. I enjoy working on ambiguous, large-scale challenges that require both strong engineering and cross-team collaboration. While I've had valuable opportunities in my current role, this position offers the kind of scale, complexity, and learning environment that aligns with where I want to grow next.
+I've reach a point where I'm looking for problems that push me further technically and organizationally. I enjoy working on ambiguous, large-scale challenges that require both strong engineering and cross-team collaboration. While I've had valuable opportunities in my current role, this position offers the kind of scale, complexity, and learning environment that aligns with where I want to grow next.  
+
+> ❓ Are you currently still employed at current employer or it comes to an end?  
+
+I'm currently employed and fully engaged in my role at Blue Yonder. But I'm open to opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, solving more complex engineering problems, and learning from strong engineering teams.  
+
 
 > [!TIP]
 > This is very common question, and you should avoid sounding negative about your current company, manager, or work.  
 > The best answer is to frame it as **moving toward something**, not **running away from something**  
+> The answer signals:  
+> ✅ Stability  
+> ✅ Professionalism  
+> ✅ Ambition  
+> ✅ Positive attitude toward you current employer  
+> ✅ Genuine interest in the new opportunity.    
+>
 > Avoid saying  
 > ❌ I'm bored.  
 > ❌ There's no growth.  
