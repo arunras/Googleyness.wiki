@@ -17,7 +17,7 @@ I approached this as an **incremental migration to microservices**, rather than 
   Broke down the monolithic `C++` system into smaller, domain-aligned services
 * **Adopted Microservices architecture using Spring Boot**  
   Built independent services with clear APIs, enabling better modularity and scalability
-* **Used a Strangler patter:**  
+* **Used a Strangler pattern:**  
   Gradually routed specific functionalities from legacy system to new microservices
 * **Maintained backward compatibility:**  
   Ensured new services integrated seamlessly with the existing system so users experienced no disruption
@@ -33,7 +33,7 @@ Through the process, I ensured we continued delivering features so that moderniz
 🏆 **RESULT:**  
 The migration significantly improved the system:
 * Enabled **independent service scaling**
-* Reduced development tie for new features
+* Reduced development time for new features
 * Improved system reliability and observability
 * Made the codebase easier to maintain and extend
 
@@ -41,7 +41,7 @@ Most importantly, we successfully transitioned critical parts of the system to a
 
 The biggest impact was enabling the system to evolve independently through microservices, allowing teams to move faster and scale effectively.
 
-✅ **User this story:**  
+✅ **Use this story:**  
 > * Most impactful project
 > * Leadership without authority
 > * System design / architecture
