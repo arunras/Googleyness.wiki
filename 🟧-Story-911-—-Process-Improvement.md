@@ -4,7 +4,7 @@
 👉 Covers: **Improve a process, Raise quality, Ownership beyond code**
 
 ⚠️ **SITUATION:**  
-I noticed recurring issue in out team—mainly rework caused by unclear requirements and inconsistent implementation approaches.
+I noticed recurring issue in our team—mainly rework caused by unclear requirements and inconsistent implementation approaches.
 
 🎯 **TASK:**  
 I wanted to improve how we approached development to reduce inefficiencies.
