@@ -7,7 +7,7 @@ One project I'm particularly proud of is designing a scalable solution for handl
 We had multiple services processing inbound files with different versions and formats, but there was no standard approach to handle version differences. Each team implemented their own logic, which led to code duplication, inconsistent behavior, and increasing maintenance overhead.
 
 🎯 **TASK:**  
-I took ownership of designing a solution that could handle evolving file versions in a clean, scalable and maintainable way across teams.
+I took ownership of designing a solution that could handle evolving file versions in a clean, scalable, and maintainable way across teams.
 
 
 🚀 **ACTION:**  
