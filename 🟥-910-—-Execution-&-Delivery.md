@@ -1,4 +1,8 @@
-# 1. Tell me about a time you had a tight deadline?
+# 1 — Tight deadline?
+
+> ❓ Tell me about a time you had a tight deadline?
+
+
 > [!TIP]
 > This question is about **prioritization, execution under pressure, and smart trade-offs**, not just "working head".
 
@@ -56,7 +60,10 @@ This experience reinforced that under tight deadlines, success comes from **clea
 
 ___
 
-# 2. Describe a time you had to deliver under pressure
+# 2 — Deliver under pressure?
+
+> ❓ Describe a time you had to deliver under pressure?
+
 > [!TIP]
 > This question is similar to "tight deadline", but focuses more one **handling pressure, uncertainty, and execution quality at the same time**.
 
@@ -115,7 +122,11 @@ This experience taught me that under pressure, it's important to stay structured
 
 ___
 
-# 3. Tell me about a time yo had to make trade-offs to ship?
+# 3 — Make trade-offs to ship?
+
+> ❓ Tell me about a time you had to make trade-offs to ship?
+
+
 > [!TIP]
 > This question is about showing **intentional trad-offs, not accidental compromises**
 
@@ -175,7 +186,10 @@ This experience reinforced that trade-offs are not about cutting quality-they're
 
 ___
 
-# 4. How did you handle multiple priorities?
+# 4 — Multiple priorities?
+
+> ❓ How did you handle multiple priorities?
+
 > [!TIP]
 > This question is really about **structured prioritization + decision-making under constraints**, not just "I multitask".
 
@@ -234,7 +248,7 @@ I've found that handling multiple priorities isn't about doing more-it's about *
 If you want to sound even more senior, add:
 > I tread prioritization as a shared decision, not an individual one.
 
-## 4.1 Story-Base (Report) : How do you handle multiple priorities?
+✅ 4.1 Story-Base (Report) : How do you handle multiple priorities?
 > [!TIP]
 > This lands better because it shows **real prioritization under pressure + stakeholder alignment**.
 
