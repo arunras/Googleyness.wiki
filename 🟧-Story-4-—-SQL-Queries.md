@@ -7,7 +7,7 @@
 I had a disagreement with a teammate about how to design a database queries for retrieving data. He preferred a single generalized query that fetched all related data for reuse, while I was concerned about performance and scalability.
 
 🎯 **TASK:**  
-My goad was to ensure we chose a solution that balanced maintainability with performance efficiency.
+My goal was to ensure we chose a solution that balanced maintainability with performance efficiency.
 
 🚀 **ACTION:**  
 I approached the disagreement collaboratively:
