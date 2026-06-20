@@ -1,4 +1,6 @@
-# 1. Tell me about a difficult technical decision?
+# 1 — Difficult technical decision?
+
+> ❓ Tell me about a difficult technical decision?
 
 > One of the most difficult technical decisions I made was during the **design of the inbound file processing system**, where I had to decide how to handle **multiple file versions across services**.
 
@@ -54,7 +56,9 @@ It was a difficult decision because it involved choosing between a **quick local
 
 ***
 
-# 2. Describe a time you had to balance speed vs quality?
+# 2 — Balance speed vs quality?
+
+> ❓ Describe a time you had to balance speed vs quality?
 
 > One clear example was when I worked on a **Shipment Reporting feature** in backend system where we had a tight delivery timeline, but the requirements were sill evolving.
 
@@ -92,7 +96,9 @@ This experience taught me that balancing **speed and quality** is not about choo
 
 ***
 
-# 3. Tell me about a time you disagreed with a design but moved forward anyway?
+# 3 — Disagreed but moved forward?
+
+> ❓ Tell me about a time you disagreed with a design but moved forward anyway?
 
 > One example was during a backend feature where we were designing how to retrieve data using SQL queries.
 
@@ -141,7 +147,9 @@ This experience reinforced for me that it's important to **voice concerns clearl
 
 ***
 
-# 4. How do you make decisions under pressure?
+# 4 — Decisions under pressure?
+
+> ❓ How do you make decisions under pressure?
 
 > I focus on breaking down the problem quickly, prioritizing what matters most, and making decisions that are **practical, low-risk, and adaptable**.
 
@@ -195,7 +203,9 @@ I've learned that under pressure, good decisions come from **simplifying choices
 
 ***
 
-# 5. Tell me about a time you had to simplify a complex system?
+# 5 — Simplify a complex system?
+
+> ❓ Tell me about a time you had to simplify a complex system?
 
 > One example that stands out is when I simplified how our system handled **inbound files with multiple versions and formats** across services.
 
