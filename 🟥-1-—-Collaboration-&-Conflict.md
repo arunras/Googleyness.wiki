@@ -1,4 +1,4 @@
-# 1: Conflict with Manager?
+# 1 — Conflict with Manager?
 
 > ❓ Describe a conflict with your manager and how you handled it?
 
@@ -20,7 +20,7 @@ We agreed on a hybrid approach—delivering a simplified version first while pla
 
 ___
 
-# 2 — Disagreed with a teammate?
+# 2 — Disagreed with teammate?
 
 >❓ Tell me about a time you disagreed with a teammate?
 
@@ -72,7 +72,7 @@ EXAMPLE: For example, in one case I disagreed on using a single generic SQL quer
 
 ___
 
-# 4. Changed someone's mind?
+# 4 — Changed someone's mind?
 
 > ❓ Tell me about a time you changed someone's mind?
 
@@ -141,7 +141,7 @@ More importantly, the way we approached the discussion helped build trust—we w
 
 ___
 
-# 5. Difficult feedback?
+# 5 — Difficult feedback?
 
 > ❓ Tell me about a time you had to give a difficult feedback?
 
@@ -167,7 +167,7 @@ More importantly, it strengthened out working relationship because the feedback 
 
 ___
 
-# 6. Work with someone difficult?
+# 6 — Work with someone difficult?
 
 > ❓ Have you ever had to work with someone difficult?
 
@@ -198,7 +198,7 @@ More importantly, it turned a potentially difficult working relationship into a 
 
 ___
 
-# 7. Conflict and Influence teammates?
+# 7 — Conflict and Influence teammates?
 
 > ❓ Tell about a time you had a conflict and needed to influence teammates?
 
@@ -235,7 +235,9 @@ More importantly, it helped establish a better pattern for future design discuss
 
 ___
 
-# 8. What types of team members do you find difficult to work with? 
+# 8 — Difficult Team Members?
+
+> ❓ What types of team members to you find difficult to work with?
 
 ✅ **Strong Answer**  
 
@@ -288,7 +290,9 @@ That experience taught me that the hardest situations usually come from differen
 
 ___
 
-# 9. Tell me about a time when you faced technical and people challenges at the same time?
+# 9 — Technical and People challenges at the same time?
+
+> ❓ Tell me about a time when you faced technical and people challenges at the same time?
 
 ⚠️ **SITUATION:**  
 
