@@ -1,4 +1,7 @@
-# 1. Story 1 (Inbound) : Tell me about something new you learned recently?
+# 1 — Something new you learned?
+
+> ❓ Story 1 (Inbound) : Tell me about something new you learned recently?
+
 > [!TIP]
 > This question is about showing **curiosity, growth, and practical application, not just listing something you read.**
 
@@ -43,7 +46,7 @@ This reinforced for me that learning isn't just about new tools—it's about dee
 > * Demonstrates **depth (distributed systems concept)**
 > * Shows **application + impact**
 
-## 1.1 Story 2 (Database Query) : Tell me about something new your learn
+✅ 1.1 Story 2 (Database Query) : Tell me about something new your learn
 
 Recently, I deepened my understanding of **database query optimization and how query design impacts performance at scale**.
 
@@ -87,7 +90,7 @@ This reinforced for me that performance issues are often not about adding more r
 > * Highlights **systems thinking**
 > * Strong for **Google (problem-solving depth)**
 
-## 1.2 Story 3 (Migration) : Tell me about something new you learned recently
+✅ 1.2 Story 3 (Migration) : Tell me about something new you learned recently
 
 Recently, I deepened my understanding of **microservices architecture trade-offs**, especially during a migration from a legacy system to **String Boot-based microservices**.
 
@@ -147,7 +150,10 @@ Now you have 3 strong "learning" stories:
 
 ___
 
-# 2. Describe a time you had to learn quickly?
+# 2 — Learn quickly?
+
+> ❓ Describe a time you had to learn quickly?
+
 > [!TIP]
 > This question is about **learning speed + execution under pressure.**
 
@@ -204,7 +210,10 @@ This experience taught me how to learn efficiently under pressure-by focusing on
 
 ___
 
-# 3. Tell me about a time you received critical feedback?
+# 3 — Received critical feedback?
+
+> ❓ Tell me about a time you received critical feedback?
+
 > [!TIP]
 > This one leverages you **Shipment Reports experience**, which is perfect for showing **receiving feedback, adapting, and improving at a system level**.
 
@@ -255,7 +264,7 @@ This experience helped me realize that critical feedback is often a signal of mi
 > * Connects feedback → **process improvement**
 > * Strong for **Google (growth mindset)**
 
-## 3.1 Story 2 (Code review) : Tell me about at time you received critical feedback?
+✅ 3.1 Story 2 (Code review) : Tell me about at time you received critical feedback?
 
 > One example was during a code review where I received critical feedback on a backend implementation I had designed for data processing.
 
@@ -385,7 +394,10 @@ I focus on learning that improves how I design and build systems, not just colle
 
 ___
 
-# 5. Tell me about a time you changed your approach?
+# 5 — Changed approach?
+
+> ❓ Tel me about a time you changed your approach?
+
 > [!TIP]
 > This question is about showing **self-awareness, adaptability, and improved judgement.**
 
@@ -436,13 +448,5 @@ This experience changed how I approach ambiguous problems-I now prioritize **ear
 > * Demonstrates **adaptability**
 > * Highlights **process improvement**
 > * Strong for **Google (learning + iteration)**
-
-
-
-
-
-
-
-
 
 ___
