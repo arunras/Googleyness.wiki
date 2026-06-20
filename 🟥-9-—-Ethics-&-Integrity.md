@@ -1,4 +1,7 @@
-# 1. Tell me about a time  you faced an ethical dilemma?
+# 1 — Ethical dilemma?
+
+> ❓ Tell me about a time you faced an ethical dilemma?
+
 > [!IMPORTANT]
 > This is a **high-signal behavioral question**, but also a **tricky one**-for software engineers, the safest strong answers are usually about **data correctness, security, compliance, or honestly under pressure** (not personal morality situations).
 
@@ -60,7 +63,7 @@ This experience reinforced for me that in engineering systems, especially those 
 > * Don't say "I've never faced one"
 > * Don't pick vague examples without real trade-offs
 
-## 1.1 Story 2 (Code Quality) : Tell me about a time you faced an ethical dilemma?
+✅ 1.1 Story 2 (Code Quality) : Tell me about a time you faced an ethical dilemma?
 > [!TIP]
 > This one is different from the shipment reporting example and is framed around **code quality vs delivery pressure (very common in real engineering environment)**.
 
@@ -196,7 +199,10 @@ This reinforced for me that backend systems, especially those dealing with data 
 
 ____
 
-# 2. Have you ever disagreed with a business decision?
+# 2 — Disagreed with a business decision?
+
+> ❓ Have you ever disagreed with a business decision?
+
 > [!TIP]
 > Answer using **cross-team / versioning + shipment context** framed the right way (disagree + influence, not confrontation)
 
@@ -258,7 +264,9 @@ This experience taught me that disagreements with business decisions are not abo
 
 ___
 
-# 3. What would you do if asked to cut corners?
+# 3 — Asked to cut corners?
+
+> ❓ What would you do if asked to cut corners?
 
 > [!TIP]
 > This is a **classic Google/Amazon-style integrity question**. They're not looking for a rigid "never cut corners" answer-they're testing whether you can **balanced delivery pressure with engineering responsibility.**
@@ -329,7 +337,10 @@ For example, during shipment reporting and inbound file processing, I've seen ca
 
 ___
 
-# 4. Tell me about a time you spoke up?
+# 4 — Speak up?
+
+> ❓ Tell me about at time you spoke up?
+
 > [!TIP]
 > Story-based answer using your **cross-team / versioning + system correectness context**, which fits this question perfectly.
 
