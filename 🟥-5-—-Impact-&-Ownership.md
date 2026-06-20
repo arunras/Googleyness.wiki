@@ -39,28 +39,29 @@ The biggest impact wasn't just modernization the system, but enabling the team t
 One project I'm particularly proud of is designing a scalable solution for handling **inbound file versioning** in a backend system.
 
 ⚠️ **SITUATION:**  
-We had multiple services processing inbound files with different versions and formats, but there was no consistent approach to handle version differences. Each team implemented their own logic, which led to duplication code, inconsistent behavior, and increasing maintenance overhead.
+We had multiple services processing inbound files with different versions and formats, but there was no standard approach to handle version differences. Each team implemented their own logic, which led to code duplication, inconsistent behavior, and increasing maintenance overhead.
 
 🎯 **TASK:**  
-I took ownership of designing a solution that could handle evolving file versions in a clean scalable and maintainable way across teams.
+I took ownership of designing a solution that could handle evolving file versions in a clean, scalable and maintainable way across teams.
+
 
 🚀 **ACTION:**  
 I started by analyzing existing implementations and identifying the root problem — version handling was implicit and inconsistent.
 
 To address this:
-* I worked with the Platform team to introduce **explicit version metadata** in the interface, so version handling became a clear contract
-* On the consumer side, I designed a structured approach using a **Template Method pattern**, where common logic was centralized and version-specific behavior was isolated
-* I ensured the solution was **backward compatible**, so existing flows weren't disrupted
-* I collaborated across teams to align on this approach and make it easy for others to adopt
+* I worked with the Platform team to introduce **explicit version metadata** in the interface, so version handling became a clear contract.
+* On the consumer side, I designed a structured approach using a **Template Method pattern**, where common logic was centralized and version-specific behavior was isolated.
+* I ensured the solution was **backward compatible**, so existing flows weren't disrupted.
+* I collaborated across teams to align on this approach and make it easy for others to adopt.
 
 🏆 **RESULT:**  
 This significantly improved the system:
 * Reduced duplicated logic across services
-* Made it easier and faster to support new file versions
 * Improved overall maintainability and consistency
+* Made it easier and faster to support new file versions
 
 **Why I'm found of it:**  
-I'm proud of this project because it went beyond solving a local problem — it created a **scalable pattern that multiple teams could adopt.**
+I'm proud of this project because it went beyond solving a local problem — it created a **scalable pattern that multiple teams could adopt and benefit from.**
 
 It required not just technical design, but also **influencing cross-team decisions and driving alignment**, which had a lasting impact on how we handled versioned data going forward.
 
