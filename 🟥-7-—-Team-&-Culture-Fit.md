@@ -1,4 +1,6 @@
-# 1. What does a good team look like to you?
+# 1 — Good team?
+
+> ❓ What does a good team look like to you?
 
 > To me, a good team is one that consistently delivers high-quality while maintaining a strong culture of **ownership, trust, and collaboration**.
 
@@ -55,7 +57,9 @@ And improves processes over time—whether it's better requirements, design revi
 
 ____
 
-# 2 How do you ensure inclusivity in a team?
+# 2 — Inclusivity in a team?
+
+> ❓ How do you ensure inclusivity in a team?
 
 > I see inclusivity as creating an environment where **everyone feels comfortable contributing, is heard, and has equal opportunity to success**. I focus on a few practical actions:
 
@@ -109,7 +113,7 @@ I've found that inclusivity isn't just about fairness—it directly improves tea
 > * Strong for **Google (collaboration & inclusivity**
 
 
-# 2.1 Story-Based: How do you ensure inclusivity in a team?
+✅ 2.1 Story-Based: How do you ensure inclusivity in a team?
 
 > One example that really shaped how I think about inclusivity was during a cross-team effort to standardize **inbound file versioning across multiple services**.
 
@@ -160,7 +164,9 @@ This experience taught me that inclusivity is not just about giving everyone a v
 
 ___
 
-# 3. Tell me about a time you helped someone succeed?
+# 3 — Helped someone succeed?
+
+> ❓ Tell me about a time you helped someone success?
 
 > One example that stands out is when I mentored a teammate who was struggling with designing and implementing a complex backed feature.
 
@@ -208,7 +214,11 @@ This experience reinforced that helping someone succeed isn't about solving prob
 
 ***
 
-# 4. How do you handle diverse perspectives?
+# 4 — Diverse perspectives?
+
+> ❓ How do you handle diverse perspectives?
+
+
 ✅ This question is about how your **leverage difference to improve outcomes**, not just tolerate them.
 
 > I see diverse perspective as a strength—they usually lead to **better decisions** if handled well. My approach is to make sure those perspectives are **understood, evaluated objectively, and aligned into a clear direction**.
@@ -267,7 +277,7 @@ I've found that the goal isn't to eliminate different perspectives—it's to **c
 > * Demonstrates **decision-making ability**
 > * Strong for **Google (collaboration + inclusivity)**
 
-## 4.1 Story-Based : How do you handle diverse perspectives?
+✅ 4.1 Story-Based : How do you handle diverse perspectives?
 
 > One example that stands out is when I was driving a cross-team design for handling **inbound file versioning** across multiple services.
 
@@ -318,9 +328,12 @@ This experience reinforced that diverse perspectives are valuable, but only if y
 
 ___
 
-# 5. What does 'being Googley' mean to you?
+# 5 — Googleyness mean to you?
 
-> To me, being Googley means combing **strong technical excellence with humility, collaboration, and a genuine focus on impact**.
+> ❓ What does 'being Googleyness' mean to you?
+
+
+> To me, being Googleyness means combing **strong technical excellence with humility, collaboration, and a genuine focus on impact**.
 
 * **1. Collaboration over ego**  
 
