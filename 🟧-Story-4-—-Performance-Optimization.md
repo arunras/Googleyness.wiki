@@ -27,7 +27,7 @@ I also ensured changes were incremental and safe to avoid production risk.
 * Lowered database load
 * Improved overall system responsiveness
 
-Moree importantly, we improved our approach to performance by adding better monitoring and query review practices.
+More importantly, we improved our approach to performance by adding better monitoring and query review practices.
 
 ***
 
