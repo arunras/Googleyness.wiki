@@ -1,39 +1,4 @@
-# 1 — Most impactful project?
-> ❓ Tell me about your most impactful project?
-
-One of my most impactful projects was leading the modernization of a legacy backend system written in C++ into a **Spring Boot-based microservices architecture**.
-
-⚠️ **SITUATION:**  
-The legacy system had become a bottleneck—it was tightly coupled, difficult to maintain, and slowed down our ability to deliver new features. It also lacked proper observability, which made debugging and scaling challenging.
-
-🎯 **TASK:**  
-My responsibility was to design and drive a migration strategy that would improve scalability and maintainability, while ensuring we didn't disrupt existing business operations.
-
-🚀 **ACTION:**  
-Instead of doing a risky full rewrite, I proposed an **incremental migration approach using the Strangler pattern**.
-* I defined clear **service boundaries based on business domains**
-* Built new **Spring Boot microservices** with well-defined APIs
-* Gradually routed functionality from the legacy system to the new services
-* Ensured **backward compatibility**, so there was not impact to existing consumers
-* Improved **observability** by adding logging and monitoring
-* Coordinated with multiple teams to align on integration and rollout
-
-Throughout the process we continues delivering features so modernization didn't block business progress.
-
-🏆 **RESULT:**  
-This had a significant impact:
-* Improved system **scalability and reliability** 
-* Reduced development time for new features
-* Enabled teams to work more independently
-* Made the system easier to maintain and extend
-
-More importantly, it set a strong foundation for future growth by moving to a **microservices architecture that allowed us to evolve the system safely over time.**
-
-The biggest impact wasn't just modernization the system, but enabling the team to move faster and scale more effectively going forward.
-
-*** 
-
-# 2 — Proud project?
+# 1 — Proud project?
 > ❓ Tell me about a project you're most proud of? And why?
 
 One project I'm particularly proud of is designing a scalable solution for handling **inbound file versioning** in a backend system.
@@ -224,6 +189,42 @@ I would also:
 This would reduce the need for refactoring later.
 
 ***
+
+# 2 — Most impactful project?
+> ❓ Tell me about your most impactful project?
+
+One of my most impactful projects was leading the modernization of a legacy backend system written in C++ into a **Spring Boot-based microservices architecture**.
+
+⚠️ **SITUATION:**  
+The legacy system had become a bottleneck—it was tightly coupled, difficult to maintain, and slowed down our ability to deliver new features. It also lacked proper observability, which made debugging and scaling challenging.
+
+🎯 **TASK:**  
+My responsibility was to design and drive a migration strategy that would improve scalability and maintainability, while ensuring we didn't disrupt existing business operations.
+
+🚀 **ACTION:**  
+Instead of doing a risky full rewrite, I proposed an **incremental migration approach using the Strangler pattern**.
+* I defined clear **service boundaries based on business domains**
+* Built new **Spring Boot microservices** with well-defined APIs
+* Gradually routed functionality from the legacy system to the new services
+* Ensured **backward compatibility**, so there was not impact to existing consumers
+* Improved **observability** by adding logging and monitoring
+* Coordinated with multiple teams to align on integration and rollout
+
+Throughout the process we continues delivering features so modernization didn't block business progress.
+
+🏆 **RESULT:**  
+This had a significant impact:
+* Improved system **scalability and reliability** 
+* Reduced development time for new features
+* Enabled teams to work more independently
+* Made the system easier to maintain and extend
+
+More importantly, it set a strong foundation for future growth by moving to a **microservices architecture that allowed us to evolve the system safely over time.**
+
+The biggest impact wasn't just modernization the system, but enabling the team to move faster and scale more effectively going forward.
+
+*** 
+
 
 # 3 — Went above responsibilities?
 > ❓ Tell me about a time you went above your responsibilities?
