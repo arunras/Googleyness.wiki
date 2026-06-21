@@ -1,4 +1,49 @@
 # 1 — Tight deadline?
+> ❓ Tell me about a time you had a tight deadline?  
+
+⚠️ **Situation:**  
+In my current role, I was responsible for delivering a **Shipment Reporting feature** for a Transportation Management System.  
+The business team needed reporting capabilities to support an upcoming operational milestone, and the timeline was aggressive.  
+
+The challenge was that we had only a few weeks to deliver, and the requirements were still evolving. Different stakeholders had different expectations about what the reports should include.  
+
+🎯 **Task:**  
+My responsibility was to deliver a solution on time while ensuring it was reliable and me the most critical business needs.  
+
+The risk was trying to build everything at once and either missing the deadline or delivering a solution that didn't solve the core problem.  
+
+🚀 **Actions:**  
+I focused on reducing risk and maximizing impact.  
+
+First, I worked with stakeholders to identify the **must-have requirements** versus the **nice-to-have** enhancements.  
+
+Then I:  
+* Prioritized the core reporting use cases that provided the highest business value.
+* Broke the work into smaller milestones and delivered incrementally.
+* Clarified assumptions early and reviewed sample outputs with stakeholders to prevent misunderstandings.
+* Kept communication frequent so stakeholders understood trade-offs and progress.
+* Deferred lower-priority enhancements to a later iteration rather than compromising the quality of the core functionality.  
+
+Throughout the project, I stayed focused on delivering on the minimum set of capabilities that would successfully support the business deadline.  
+
+🏆 **Result:**  
+We delivered the **shipment reporting feature** on schedule and successfully supported the business milestone.  
+
+The users immediately began using the reports, and because we had designed the solution to be extensible, we were able to add additional capabilities later without significant rework.  
+
+✅ **What I learned:**  
+> The experience reinforced that under tight deadlines, success comes from prioritizing ruthlessly, making trade-offs explicit, and focusing the team on the highest-value work rather than trying to do everything.  
+
+🔥 **Google-Friendly Closing:**  
+> Having a tight deadline doesn't mean sacrificing quality. It means being deliberate about what you build first, communicating trade-offs clearly, and delivering the highest-impact solution within the available time. 
+
+
+
+
+***
+
+
+# 1 — Tight deadline?
 
 > ❓ Tell me about a time you had a tight deadline?
 
