@@ -41,6 +41,15 @@ The users immediately began using the reports, and because we had designed the s
 
 ---
 
+⭐ **Why this answer is strong:**  
+
+> * Shows **prioritization** (very important
+> * Demonstrates **trade-offs** thinking (scope vs quality)
+> * Highlights **communication + execution**
+> * Strong for **Google (structured thing)** and **Amazon** (bias for action)
+
+---
+
 > [!TIP]
 > This question is about:  
 > ✅ Prioritization  
@@ -79,68 +88,6 @@ This story also works for:
 * Tell me about a time requirements were unclear.
 
 ***
-
-# 1 — Tight deadline?
-
-> ❓ Tell me about a time you had a tight deadline?
-
-
-> [!TIP]
-> This question is about **prioritization, execution under pressure, and smart trade-offs**, not just "working head".
-
-➡️ One example is when I was working on delivering a **Shipment Reporting feature** under a tight deadline driven by business needs.
-
-⚠️ **SITUATION:**  
-The business team needed the reporting feature delivered quickly to support operational decisions.   
-
-However, the challenge was:
-* Requirements were still evolving
-* The feature involved **complex filtering and edge cases**
-* Timeline was fixed due to downstream dependencies
-
-🎯 **TASK:**  
-
-I needed to deliver a working solution within the deadline while ensuring we didn't compromise on critical correctness.
-
-🚀 **ACTION:**  
-
-* **Prioritized core functionality first:**  
-  I identified the **must-have use cases** that delivered the most buniess value and focused on those first
-* **Scoped carefully:**  
-  Instead of trying to cover all edge cases upfront, I:
-  * deferred non-critical scenarios
-  * clearly aligned with stakeholders on what would be included vs excluded
-* **Iterative delivery:**  
-  * I broke the work into smaller milestones and validated progress frequently to avoid surprises
-* **Maintained quality where it mattered:**  
-  I ensured that:  
-  * core logic was correct
-  * critical paths were well tested
-  * no data integrity issues were introduced
-* **Communicated proactively:**  
-  I kept stakeholders informed about progress, trade-offs, and any risks
-
-🏆 **RESULT:**  
-
-* Delivered the feature on time
-* Meth the key business requirements
-* Avoided unnecessary complexity and rework
-* Built a foundation for future enhancement 
-
-🤔 **REFLECTION:**  
-
-This experience reinforced that under tight deadlines, success comes from **clear prioritization, controlled scope, and continuous alignment**, not just working faster.
-
-🔥 **Strong closing line:**  
-> When deadlines are tight, I focus on delivering the highest value safely, rather than trying to do everything at onces.
-
-⭐ **Why this answer is strong:**  
-> * Shows **prioritization (very important)**
-> * Demonstrates **trade-off thinking (scope vs quality)**
-> * Highlights **communication + execution**
-> * Strong for **Google (structured thinking) and Amazon (bias for action)**
-
-___
 
 # 2 — Deliver under pressure?
 
