@@ -17,7 +17,7 @@ To address this:
 * I worked with the Platform team to introduce **explicit version metadata** in the interface, so version handling became a clear contract.
 * On the consumer side, I designed a structured approach using a **Template Method pattern**, where common logic was centralized and version-specific behavior was isolated.
 * I ensured the solution was **backward compatible**, so existing flows weren't disrupted.
-* I collaborated across teams to align on this approach and make it easy for others to adopt.
+* I collaborated across teams to align on this approach, and make it easy for others to adopt.
 
 🏆 **RESULT:**  
 This significantly improved the system:
@@ -234,17 +234,18 @@ One example that stands out was when I worked on handling **inbound file version
 ⚠️ **SITUATION:**  
 Initially, my responsibility was limited to implementing version handling with my own service. However, I noticed that different teams were handling file versions inconsistently — each service had its own logic, which led to duplicated code, inconsistent behavior, and growing maintenance complexity.
 
-🎯 **TASK:**  NA
-
+🎯 **TASK:**  
+Even though it wasn't formally my responsibility, I took initiative to address the problem at a broader level.  
 
 🚀 **ACTION (Going beyond scope):**  
-Even though it wasn't formally my responsibility, I took initiative to address the problem at a broader level:
-* I analyzed how different teams were handling versioning and identified common patterns and gaps
-* Proposed introducing **explicit version metadata** in the shared interface, which required coordination with the Platform team
-* Designed a standardized approach using a **Template Method pattern** to separate common logic from version-specific logic
-* Facilitated discussions across teams to align on this approach
-* Ensured the solution was **backward compatible** so adoption would be smooth and low-risk
-* Created examples and guidance to make it easy for other teams to adopt
+I started by analyzing existing implementation and identifying the root problem — version handling was implicit and inconsistent.
+
+To address this:  
+
+* I worked with the Platform team to introduce **explicit version metadata** in the interface, so version handling became a clear contract.
+* I designed a structured approach using **Template Method pattern**, where common logic was centralized and version-specific was isolated.
+* I ensured the solution was **backward compatible**, so existing flows were not disrupted.
+* I collaborate across teams to align on this approach, and make it easy for others to adopt.
 
 🏆 **RESULT:**  
 This had a broader impact beyond my original scope:
