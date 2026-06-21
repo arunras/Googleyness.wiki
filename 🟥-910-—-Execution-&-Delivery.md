@@ -1,6 +1,8 @@
 # 1 — Tight deadline?
 > ❓ Tell me about a time you had a tight deadline?  
 
+➡️ One example is when I was working on delivering a **Shipment Reporting feature** under a tight deadline driven by business needs. 
+
 ⚠️ **Situation:**  
 In my current role, I was responsible for delivering a **Shipment Reporting feature** for a Transportation Management System.  
 The business team needed reporting capabilities to support an upcoming operational milestone, and the timeline was aggressive.  
@@ -8,7 +10,7 @@ The business team needed reporting capabilities to support an upcoming operation
 The challenge was that we had only a few weeks to deliver, and the requirements were still evolving. Different stakeholders had different expectations about what the reports should include.  
 
 🎯 **Task:**  
-My responsibility was to deliver a solution on time while ensuring it was reliable and me the most critical business needs.  
+My responsibility was to deliver a solution on time while ensuring it was reliable and met the most critical business needs.  
 
 The risk was trying to build everything at once and either missing the deadline or delivering a solution that didn't solve the core problem.  
 
@@ -18,10 +20,10 @@ I focused on reducing risk and maximizing impact.
 First, I worked with stakeholders to identify the **must-have requirements** versus the **nice-to-have** enhancements.  
 
 Then I:  
-* Prioritized the core reporting use cases that provided the highest business value.
+* Prioritized the core reporting use cases that delivered the highest business value.
 * Broke the work into smaller milestones and delivered incrementally.
 * Clarified assumptions early and reviewed sample outputs with stakeholders to prevent misunderstandings.
-* Kept communication frequent so stakeholders understood trade-offs and progress.
+* Kept stakeholders informed about progress, trade-offs and any risks.
 * Deferred lower-priority enhancements to a later iteration rather than compromising the quality of the core functionality.  
 
 Throughout the project, I stayed focused on delivering on the minimum set of capabilities that would successfully support the business deadline.  
@@ -31,17 +33,52 @@ We delivered the **shipment reporting feature** on schedule and successfully sup
 
 The users immediately began using the reports, and because we had designed the solution to be extensible, we were able to add additional capabilities later without significant rework.  
 
-✅ **What I learned:**  
-> The experience reinforced that under tight deadlines, success comes from prioritizing ruthlessly, making trade-offs explicit, and focusing the team on the highest-value work rather than trying to do everything.  
+🤔 **Refection:**  
+> The experience reinforced that under tight deadlines, success comes from clear prioritization, controlled scope, and continuous alignment, not just working faster.  
 
 🔥 **Google-Friendly Closing:**  
-> Having a tight deadline doesn't mean sacrificing quality. It means being deliberate about what you build first, communicating trade-offs clearly, and delivering the highest-impact solution within the available time. 
+> When deadlines are tight, I focus on delivering the highest value safely, rather than trying to do everything at once. 
 
+---
 
+> [!TIP]
+> This question is about:  
+> ✅ Prioritization  
+> ✅ Execution under pressure  
+> ✅ Smart trade-offs  
+> ❌ Not just "working hard".  
 
+---
+
+**Google Follow-Up Questions**  
+
+✅ **F1: Why couldn't the deadline move?**  
+
+> The reporting capability was needed to support an important business milestone, so delaying it would have impacted operational planning.  
+
+✅ **F2: What trade-offs did you make?**  
+
+> I prioritized the core reporting features and deferred less critical enhancements to future iterations.  
+
+✅ **F3: Did you cut corners?**  
+
+> No. I reduced scope, not quality. I maintained reliability and data correctness while intentionally postponing lower-value features.  
+
+✅ **F4. What would you do differently?**  
+
+> I would engage stakeholders even earlier around examples and acceptance criteria to reduce requirement ambiguity sooner.  
+
+---
+
+This story also works for:  
+
+* Describe a time you delivered under pressure.
+* Describe a time you balanced speed vs quality.
+* Describe a time you had to make trade-offs to ship.
+* How do you prioritize when everything is urgent.
+* Tell me about a time requirements were unclear.
 
 ***
-
 
 # 1 — Tight deadline?
 
