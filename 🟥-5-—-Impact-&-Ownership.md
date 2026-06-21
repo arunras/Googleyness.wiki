@@ -4,7 +4,7 @@
 One project I'm particularly proud of is designing a scalable solution for handling **inbound file versioning** in a backend system.
 
 ⚠️ **SITUATION:**  
-We had multiple services processing inbound files with different versions and formats, but there was no standard approach to handle version differences. Each team implemented their own logic, which led to code duplication, inconsistent behavior, and increasing maintenance overhead.
+We had multiple services processing inbound files with different versions and formats, but there was no standard approach to handle version differences. Each team implemented their own logic, which led to duplicated code, inconsistent behavior, and increasing maintenance complexity.
 
 🎯 **TASK:**  
 I took ownership of designing a solution that could handle evolving file versions in a clean, scalable, and maintainable way across teams.
@@ -21,7 +21,7 @@ To address this:
 
 🏆 **RESULT:**  
 This significantly improved the system:
-* Reduced duplicated logic across services
+* Reduced duplicated logic across multiple services
 * Improved overall maintainability and consistency
 * Made it easier and faster to support new file versions
 
