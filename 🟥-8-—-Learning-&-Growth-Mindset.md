@@ -3,7 +3,7 @@
 > ❓ Describe a time you had to learn something quickly?  
 
 ⚠️ **Situation:**  
-In my previous role, our team decided to modernized a legacy application built in **C++** by migrating it to a **Spring Boot microservices** architecture.  
+In my previous role, our team decided to modernized a legacy **C++** application by migrating it into a **Spring Boot microservices** architecture.  
 
 At the time, I had experience with Java backend development, but I had limited hands-on experience designing  and building microservices at that scale. The project was important because the legacy system had become difficult to maintain and scale, and we had aggressive delivery timelines.  
 
