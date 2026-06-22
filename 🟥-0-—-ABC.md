@@ -1,3 +1,43 @@
+# ✅ Atoms
+
+✅ **Why Atoms❓**  
+
+What excites me about **Atoms** is that it's solving at the intersection of software, data, and real-world operations.  
+
+I've spent most of my career building large-scale backend systems that help customers make operational decisions. The opportunity to build data infrastructure that enables analytics and machine learning on real-world operational data is a natural next step for me. I also enjoy environment where engineers have end-to-end ownership and can move quickly.  
+
+---
+
+✅ **Why leaving current job?**  
+
+I've enjoyed my current role and learned a lot from building large-scale enterprise systems. At this point of my career, I'm looking for an environment where I can have broader ownership, work closer to data and intelligence platforms, and help build products from the ground up.  
+Atoms offers that combination of technical depth, real-world impact, and startup ownership.
+
+---
+
+❓ **Questions to Ask Them**  
+
+About Culture
+
+* What does success look like in the first six months?
+* What traits make engineers successful at Atoms?
+
+About the Team
+
+* What are the biggest challenges the Data Infrastructure team is solving this year?
+* What is the current data stack?
+* How much of the platform is real-time versus batch?
+
+About Architecture
+
+* What scale of data are you processing today?
+* What are the biggest bottlenecks?
+* How do data scientists interact with the platform?
+
+
+
+***
+
 # ✅ GM
 
 🚀 **1. The Fit and why GM?**
