@@ -3,13 +3,11 @@
 > ❓ Describe a time you had to learn something quickly?  
 
 ⚠️ **Situation:**  
-
-In my previous role, our team decided to modernized a legacy application built in **C++** by migrating it to as **Spring Boot microservices** architecture.  
+In my previous role, our team decided to modernized a legacy application built in **C++** by migrating it to a **Spring Boot microservices** architecture.  
 
 At the time, I had experience with Java backend development, but I had limited hands-on experience designing  and building microservices at that scale. The project was important because the legacy system had become difficult to maintain and scale, and we had aggressive delivery timelines.  
 
 🎯 **Task:**  
-
 I had to quickly learn the basics of:  
 * Microservices architecture principles
 * Service decomposition and defining boundaries
@@ -20,7 +18,6 @@ I had to quickly learn the basics of:
 At the same time, I still had to contribute to the project and deliver features.  
 
 🚀 **Action:**  
-
 I started by taking a structured approach.  
 
 First, I focused on understanding the fundamentals of microservices and the trade-offs compared to monolithic systems.  
@@ -35,7 +32,6 @@ Then I:
 As I became more comfortable, I began contributing to architectural discussions, helping define service boundaries, and implementing backend services.  
 
 🏆 **Result:**  
-
 The migration was successfully delivered and significantly improved the system's scalability, deployment flexibility, and maintainability.  
 
 Personally, I. became proficient in designing and building Spring Boot microservices and gained a much deeper understanding of distributed systems concepts and architectural trade-offs.   
