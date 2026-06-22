@@ -1,3 +1,59 @@
+# 1 — Leaving current job
+> ❓ Why do you want to leave your current job?  
+
+🔥 **Short**  
+
+I've enjoyed my current role and learned a lot from building large-scale enterprise system and leading cross-team initiatives.  
+At this point, I'm looking for the opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, learning from strong engineering teams, and contributing to systems with broader impact.  
+That's what excites me about this role.
+
+---
+
+I'm currently employed and fully engaged in my role at Blue Yonder. But I'm open to opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, solving more complex engineering problems, and learning from strong engineering teams.  
+---
+
+🔥 **Short Version (30 seconds)**  
+
+I've enjoyed my current role and learned a lot from building scalable backend systems and leading cross-team initiatives. At this point, I'm looking for my next growth opportunity - specifically working on larger-scale challenges, learning from strong engineering teams, and contributing to systems with broader impact. That's what excites me about this role.  
+
+---
+
+✅ **Google Version**  
+
+I've had a great experience in my current role and have learned a lot. I've had opportunities to work on complex backend systems, lead cross-team initiatives, and solve challenging problems around scalability and maintainability.  
+
+At this stage of my career, I'm looking for an opportunity to work on **even larger-scale systems** and **more complex engineering challenges**. I'm particularly excited by environments where engineers collaborate across teams, tackle ambiguous problems, and make decisions that impact products at significant scale.  
+
+That's what makes this opportunity particularly appealing to me. I feel my experience positions me to contribute quickly, and I also see tremendous opportunities to continue growing as an engineer. 
+
+⭐ **Stronger Version For Google L5**  
+I've reach a point where I'm looking for problems that push me further technically and organizationally. I enjoy working on ambiguous, large-scale challenges that require both strong engineering and cross-team collaboration. While I've had valuable opportunities in my current role, this position offers the kind of scale, complexity, and learning environment that aligns with where I want to grow next.  
+
+> ❓ Are you currently still employed at current employer or it comes to an end?  
+
+I'm currently employed and fully engaged in my role at Blue Yonder. But I'm open to opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, solving more complex engineering problems, and learning from strong engineering teams.  
+
+
+> [!TIP]
+> This is very common question, and you should avoid sounding negative about your current company, manager, or work.  
+> The best answer is to frame it as **moving toward something**, not **running away from something**  
+> The answer signals:  
+> ✅ Stability  
+> ✅ Professionalism  
+> ✅ Ambition  
+> ✅ Positive attitude toward you current employer  
+> ✅ Genuine interest in the new opportunity.    
+>
+> Avoid saying  
+> ❌ I'm bored.  
+> ❌ There's no growth.  
+> ❌ I want a higher salary.  
+> ❌ I don't like management.  
+> ❌ I want to leave because of reorganization.  
+> Even if those are partly true, they can make interviews worry that you'll leave their company for similar reasons.
+
+***
+
 # 1 — Why should we hire you?
 > [!TIP]
 > This question is about clearly connecting **your strengths -> their needs -> impact**.
@@ -108,44 +164,3 @@ This had helped me move faster and build more maintainable systems.
 > I used to over-engineer early, but now I focus on simple, extensible solutions and validating requirements first.
 
 ***
-
-# 4 — Leaving current job
-> ❓ Why do you want to leave your current job?  
-
-🔥 **Short Version (30 seconds)**  
-
-I've enjoyed my current role and learned a lot from building scalable backend systems and leading cross-team initiatives. At this point, I'm looking for my next growth opportunity - specifically working on larger-scale challenges, learning from strong engineering teams, and contributing to systems with broader impact. That's what excites me about this role.  
-
-✅ **Google Version**  
-
-I've had a great experience in my current role and have learned a lot. I've had opportunities to work on complex backend systems, lead cross-team initiatives, and solve challenging problems around scalability and maintainability.  
-
-At this stage of my career, I'm looking for an opportunity to work on **even larger-scale systems** and **more complex engineering challenges**. I'm particularly excited by environments where engineers collaborate across teams, tackle ambiguous problems, and make decisions that impact products at significant scale.  
-
-That's what makes this opportunity particularly appealing to me. I feel my experience positions me to contribute quickly, and I also see tremendous opportunities to continue growing as an engineer. 
-
-⭐ **Stronger Version For Google L5**  
-I've reach a point where I'm looking for problems that push me further technically and organizationally. I enjoy working on ambiguous, large-scale challenges that require both strong engineering and cross-team collaboration. While I've had valuable opportunities in my current role, this position offers the kind of scale, complexity, and learning environment that aligns with where I want to grow next.  
-
-> ❓ Are you currently still employed at current employer or it comes to an end?  
-
-I'm currently employed and fully engaged in my role at Blue Yonder. But I'm open to opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, solving more complex engineering problems, and learning from strong engineering teams.  
-
-
-> [!TIP]
-> This is very common question, and you should avoid sounding negative about your current company, manager, or work.  
-> The best answer is to frame it as **moving toward something**, not **running away from something**  
-> The answer signals:  
-> ✅ Stability  
-> ✅ Professionalism  
-> ✅ Ambition  
-> ✅ Positive attitude toward you current employer  
-> ✅ Genuine interest in the new opportunity.    
->
-> Avoid saying  
-> ❌ I'm bored.  
-> ❌ There's no growth.  
-> ❌ I want a higher salary.  
-> ❌ I don't like management.  
-> ❌ I want to leave because of reorganization.  
-> Even if those are partly true, they can make interviews worry that you'll leave their company for similar reasons.
