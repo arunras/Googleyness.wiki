@@ -1,4 +1,88 @@
-# 1 — Something new you learned?
+# 1 — Learn quickly?
+
+> ❓ Describe a time you had to learn something quickly?  
+
+⚠️ **Situation:**  
+
+In my previous role, our team decided to modernized a legacy application built in **C++** by migrating it to as **Spring Boot microservices** architecture.  
+
+At the time, I had experience with Java backend development, but I had limited hands-on experience designing  and building microservices at that scale. The project was important because the legacy system had become difficult to maintain and scale, and we had aggressive delivery timelines.  
+
+🎯 **Task:**  
+
+I had to quickly learn the basics of:  
+* Microservices architecture principles
+* Service decomposition and defining boundaries
+* Inter-service communication patterns
+* Deployment and operational considerations
+* Designing for scalability and resilience  
+
+At the same time, I still had to contribute to the project and deliver features.  
+
+🚀 **Action:**  
+
+I started by taking a structured approach.  
+
+First, I focused on understanding the fundamentals of microservices and the trade-offs compared to monolithic systems.  
+
+Then I:  
+* Studied internal documentation and architecture guidelines.
+* Reviewed existing implementations and design examples.
+* Worked closely with experienced team members and asked question early.
+* Started with smaller services to gain practical experience before taking on more complex components.
+* Continuously applied what I learned immediately rather than waiting until I felt like an expert.  
+
+As I became more comfortable, I began contributing to architectural discussions, helping define service boundaries, and implementing backend services.  
+
+🏆 **Result:**  
+
+The migration was successfully delivered and significantly improved the system's scalability, deployment flexibility, and maintainability.  
+
+Personally, I. became proficient in designing and building Spring Boot microservices and gained a much deeper understanding of distributed systems concepts and architectural trade-offs.   
+
+🤔 **What I learned:**  
+> The experience reinforced that learning quickly isn't about knowing everything upfront. It's about breaking a new domain into fundamentals, learning incrementally, and applying knowledge immediately through hands-on work.  
+
+🔥 **Strong Google-Friendly Closing**  
+> One thin I learned is that technology changes constantly. The ability to learn quickly and become productive in unfamiliar areas is often more valuable than already knowing a specific technology.  
+
+---
+
+🟢 **Like Google Follow-Up Questions**  
+
+✅ Why did you choose microservices?  
+
+> The legacy application had become difficult to scale and maintain. We wanted better modularity, independent deployments, and clearer ownership.  
+
+✅ What was the hardest thing to learn?  
+
+> Understanding service boundaries and distributed systems trade-offs. Splitting a monolith into services isn't just moving code - it changes how data, communication, and failure scenarios and managed.  
+
+✅ Did you make mistakes?  
+
+> Yes. Early one, I underestimated the importance of defining service boundaries correctly. That experience taught me to thin carefully about domain ownership and coupling.  
+
+✅ How long did it take before you became productive?  
+
+> I became productive by learning incrementally and immediately applying concepts in real work rather than trying to master everything first.
+
+---
+
+⭐ **Why this is strong for Google L5**  
+
+This story demonstrates:  
+* Learning agility
+* Handling ambiguity
+* Technical curiosity
+* Growth mindset
+* Ability to acquire new skills under pressure
+* Distributed systems understanding  
+
+All of these are strong signals for a senior engineer.
+
+***
+
+# 2 — Something new you learned?
 
 > ❓ Story 1 (Inbound) : Tell me about something new you learned recently?
 
@@ -147,66 +231,6 @@ Now you have 3 strong "learning" stories:
 > 3. **Microservices migration** → architecture depth
 
 👉 This is exactly what top candidates to-**multiple angles of growth**
-
-___
-
-# 2 — Learn quickly?
-
-> ❓ Describe a time you had to learn quickly?
-
-> [!TIP]
-> This question is about **learning speed + execution under pressure.**
-
-One example that stands out is when I had to quick learn and apply **database performance optimization techniques** to resolve a production issue.
-
-⚠️ **SITUATION:**  
-
-We had a backend service where API latency suddenly increased under load. This started impacting downstream systems, and we needed to resolve it quickly.
-
-At that time, I had a general understanding of SQL, but not deep expertise in **query execution plans and performance tuning**.
-
-🎯 **TASK:**  
-
-I needed to quickly identify the root cause and implement a fix, even though it required knowledge I hadn't fully developed yet.
-
-🚀 **ACTION:**  
-
-* **Focused learning on what mattered most:**  
-  Instead of trying to learning everything, I targeted:
-  * how query execution plans work
-  * indexing strategies
-  * impact of joins and data retrieval patterns
-* **Learned and applied in parallel:**  
-  I didn't separate learning form execution - I:
-  * analyzed slow queries
-  * studied their execution plans
-  * immediately applies optimizations
-* **Iterated quickly:**  
-  I tested improvement incrementally:
-  * reducing unnecessary joins
-  * selecting only required fields
-  * adding appropriate indexes 
-* **Validated with real data:**  
-  Measured latency improvements after each change to ensure effectiveness.
-
-🏆 **RESULT:**  
-
-* Reduced API latency significantly
-* Stabilized the system under load
-* Improved my ability to diagnose performance issue going forward
-
-🤔 **REFLECTION:**  
-
-This experience taught me how to learn efficiently under pressure-by focusing on the highest-impact areas and applying knowledge immediately rather than waiting to fully master it.
-
-🔥 **Strong closing line:**  
-> When I need to learn quickly, I focus on just enough depth to solve the problem, and I reinforce that learning by applying it immediately.
-
-⭐ **Why this answer is strong:**  
-> * Shows **learning under pressure**
-> * Demonstrates **practical application (not theoretical)**
-> * Highlights **problem-solving + execution**
-> * Strong for **Google (learning ability)**
 
 ___
 
