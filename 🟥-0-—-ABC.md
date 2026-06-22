@@ -15,6 +15,15 @@ Atoms offers that combination of technical depth, real-world impact, and startup
 
 ---
 
+💃 **Behavioral Questions**  
+
+- [ ] Tell me about a time requirements were unclear?
+- [ ] Tell me about a time you had to learn something quickly?
+- [ ] Tell me about a time you influenced without authority?
+- [ ] Tell me about a difficult technical decision.
+
+---
+
 ❓ **Questions to Ask Them**  
 
 About Culture
