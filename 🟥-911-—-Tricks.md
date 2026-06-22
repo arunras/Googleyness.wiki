@@ -4,17 +4,9 @@
 🔥 **Short**  
 
 I've enjoyed my current role and learned a lot from building large-scale enterprise system and leading cross-team initiatives.  
-At this point, I'm looking for the opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, learning from strong engineering teams, and contributing to systems with broader impact.  
+At this point, I'm looking for the opportunities that align with my long-term career goals.  
+I'm particularly interested in working on larger-scale challenges, learning from strong engineering teams, and contributing to systems with broader impact.  
 That's what excites me about this role.
-
----
-
-I'm currently employed and fully engaged in my role at Blue Yonder. But I'm open to opportunities that align with my long-term career goals. I'm particularly interested in working on larger-scale systems, solving more complex engineering problems, and learning from strong engineering teams.  
----
-
-🔥 **Short Version (30 seconds)**  
-
-I've enjoyed my current role and learned a lot from building scalable backend systems and leading cross-team initiatives. At this point, I'm looking for my next growth opportunity - specifically working on larger-scale challenges, learning from strong engineering teams, and contributing to systems with broader impact. That's what excites me about this role.  
 
 ---
 
