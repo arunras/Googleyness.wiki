@@ -20,7 +20,7 @@ Then I:
 * Studied architecture documentation and design guidelines.
 * Reviewed existing implementations and identified common patterns.
 * Worked closely with experienced engineers and asked questions early.
-* Start with smaller services to gain hands-on experience before taking on more complex components.
+* Started with smaller services to gain hands-on experience before taking on more complex components.
 * Applied what I learned immediately by implementing services and participating in design discussions rather than waiting until I felt like an expert.  
 
 As I became more comfortable, I began contributing to architectural discussions, helping define service boundaries, and communication patterns between services.  
