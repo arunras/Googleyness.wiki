@@ -7,7 +7,7 @@ In my previous role, our team decided to modernize a large, business-critical C+
 At the time, I had strong Java backend experience, but I had limited hands-on experience designing and building microservices at that scale, and the project had aggressive timelines. 
 
 🎯 **Task:**  
-I needed to quickly ramp up on **microservices architecture, distributed system concepts, and spring boot patterns**, while simultaneously contributing to high-priority migration effort.  
+I needed to quickly ramp up on understanding **microservices architecture, distributed system concepts, and spring boot patterns**, while simultaneously contributing to high-priority migration effort.  
 
 My goal was not only to learn the technology but also to become productive enough to design and implement services that would be part for the new platform.  
 
