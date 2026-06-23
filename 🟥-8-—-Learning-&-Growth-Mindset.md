@@ -14,7 +14,7 @@ My goal was not only to learn the technology but also to become productive enoug
 🚀 **Action:**  
 I approached the problem in a structured way.  
 
-First, I focused on understanding the fundamentals - why we were moving to microservices and what problems were were trying to solve, such as independent deployment, scalability, and service ownership.  
+First, I focused on understanding the fundamentals - why we were moving to microservices and what problems we were trying to solve, such as scalability, independent deployment, and service ownership.  
 
 Then I:  
 * Studied architecture documentation and design guidelines.
@@ -34,7 +34,7 @@ Personally, I became proficient in building Spring Boot microservices and develo
 > The experience reinforced that learning quick is **less** about memorizing a new technology and **more** about understanding fundamentals, applying knowledge incrementally, and continuously learning through hands-on experience.  
 
 🔥 **Strong Google Closing:**  
-> One thing I've learned is that technologies change constantly. The ability to quickly understanding fundamentals, become productive in unfamiliar areas, and deliver result while learning, is one of the most valuable skills and engineer can develop.
+> One thing I've learned is that technologies change constantly. The ability to quickly understanding fundamentals, become productive in unfamiliar areas, and deliver result while learning, is one of the most valuable skills an engineer can develop.
 
 ---
 
