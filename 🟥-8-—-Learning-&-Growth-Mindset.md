@@ -2,7 +2,7 @@
 > ❓ Describe a time you had to learn something quickly?  
 
 ⚠️ **Situation:**  
-In my previous role, our team decided to modernize a large, business-critical C++ application that had become a bottleneck for scalability and development velocity. We were migrating to a Spring Boot microservices architecture.
+In my previous role, our team decided to modernize a large, business-critical C++ application that had become a bottleneck for scalability and development velocity. The plan was to migrate the application to a Spring Boot microservices architecture.
 
 At the time, I had strong Java backend experience, but I had limited hands-on experience designing and building microservices at that scale, and the project had aggressive timelines. 
 
