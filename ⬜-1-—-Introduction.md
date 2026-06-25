@@ -21,7 +21,7 @@ I've worked on several _backend_ and _distributed systems_ projects, but three s
 
 **First**, I led an `Inbound File Versioning` initiative that standardized how multiple file formats and versions were processed across services, while maintaining backward compatibility.  
 
-**Second**, I developed a `Shipment Reporting System` for Transportation Management System, where I had to balance _changing requirements_ and a _tight deadline_ and deliver incrementally.  
+**Second**, I developed a `Shipment Reporting Capability` for Transportation Management System, where I had to balance _changing requirements_ with a _tight deadline_ and deliver incrementally.  
 
 **Third**, I helped migrate a `Legacy C++ Application` to spring boot microservices, improving scalability and maintainability.  
 
