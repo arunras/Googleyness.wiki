@@ -10,7 +10,7 @@ I've spent most of my career building large-scale backend systems that help cust
 
 ✅ **Why leaving current job?**  
 
-I've enjoyed my current role and learned a lot from building large-scale enterprise systems. At this point of my career, I'm looking for an environment where I can have broader ownership, work closer to data and intelligence platforms, and help build products from the ground up.  
+I've enjoyed my current role and learned a lot from building large-scale enterprise systems. At this point of my career, I'm looking for an opportunity where I can have broader ownership, work closer to data and intelligence platforms, and help build products from the ground up.  
 Atoms offers that combination of technical depth, real-world impact, and startup ownership.
 
 ---
