@@ -1,5 +1,5 @@
 ## Phrases 
-* Just a quick note. I'm at the library study room today. It should be quiet, but there maybe occasional background noise. Thanks for your understanding.
+* Just a quick note. I'm at the library study room today. It should be quiet, but there may be occasional background noise. Thanks for your understanding.
 
 
 
