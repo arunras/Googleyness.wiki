@@ -1,3 +1,8 @@
+## Phrases 
+* Just a quick note. I'm at the library study room today. It should be quiet, but there maybe occasional background noise. Thanks for your understanding.
+
+
+
 ## What to say
 1. Let me **think** a second...
 2. Let me **clarify** the requirement first...
