@@ -2,7 +2,7 @@
 > ❓ Tell me about a time requirements were unclear?  
 
 ⚠️ **Situation:**  
-One example was when I was tasked with implementing a **Shipment Reporting feature** for our Transportation Management System.  
+One example was when I was working on implementing a **Shipment Reporting feature** for our Transportation Management System.  
 
 The business wanted visibility into shipment data through customizable reports, but the requirements were not well-defined. Different stakeholders had different expectations about filtering, report structure, and how the data should be presented. There was not detailed specification, and several requirements were based on assumption rather than documented business rules.  
 
