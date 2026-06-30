@@ -1,3 +1,35 @@
+**STORY**  
+
+⚠️ **Situation:**  
+
+In my previous role, we had large backend system written in C++ that had grown over many years. As system evolved, it became increasingly difficult to maintain. Because it was a tightly coupled, even small changes required significant effort, deployments were risky, and adding new features became slower over time.  
+
+🎯 **Task:**  
+
+The goal was to modernize the platform by moving to a Spring Boot microservices architecture. My responsibility was to help design and implement that migration while ensuring we could continue supporting the business without disrupting existing operations.  
+
+🚀 **Actions:**  
+
+Instead of rewriting everything at once, I chose an **incremental migration strategy**, which significantly reduced risk.  
+
+First, I identified logical service boundaries by breaking monolith into business domains. I then built independent Spring Boot microservices with well-defined APIs.
+
+To void disrupting production, I gradually moved functionality from legacy system to the new services using the **Strangler Pattern**. This allowed the legacy application and the new microservices to run side by side while we migrated functionality piece by piece.  
+
+As part of modernization, I also improved engineering practices by writing cleaner, more modular code, strengthen error handling, improving automated testing, and adding logging and monitoring so we had much better visibility into production.  
+
+Since the migration affected multiple teams, I collaborated closely with engineers across the organization to align on APIs, integration points, and rollout plans. Throughout the project, we continued delivering new business features so modernization never blocked production development.  
+
+🏆 **Result:**  
+
+The migration significantly improved the system.  
+
+Services could now be deployed and scaled independently, development became faster because teams could work on individual services without affecting the entire system, and improve observability made troubleshooting production issues much easier.  
+
+🤔 **Reflect:**  
+> This project reinforced that successful modernization is rarely about rewriting everything. It's about making thoughtful architectural decision, minimizing risk through incremental delivery, and bringing people along so the organization can continue delivering value througtout the transitions.
+
+
 ***
 **Story 3 — Migration (C++ → Spring Boot)**
 ***
