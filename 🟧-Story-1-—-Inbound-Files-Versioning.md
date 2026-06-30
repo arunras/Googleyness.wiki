@@ -11,7 +11,7 @@ My goal was to design a scalable solution that could handle both **current** and
 
 🚀 **ACTION:**  
 * Identified lack of **explicit version handling** as root problem
-* Drove alignment with Platform team to expose **version metadata in interface**
+* Drove alignment with Platform team to expose **explicit version metadata in interface**
 * Designed solution using **Template Method pattern** for version-specific
 * Ensured **backward compatibility and incremental adoption**
 * Influenced cross-team instead of solving locally
