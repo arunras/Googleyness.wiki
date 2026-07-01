@@ -2,11 +2,11 @@
 
 ✅ **Why Visa ❓**  
 
-I'm interested in **Visa** because it's an opportunity to work on technology that operates at an incredible global scale. Every transaction has to be processed securely, reliably, and with very low latency, and I enjoy solving exactly those kinds of distributed systems challenges.  
+I'm interested in **Visa** because it's an opportunity to work on technology that operates at an global scale. Every transaction has to be processed securely, reliably, and with very low latency, and I enjoy solving exactly those kinds of distributed systems challenges.  
 
 Over they past 10 years, I've designed and built large-scale backend system using Java, improved system reliability, scalability, and maintainability. I particularly enjoy driving architectural improvements and collaborating across teams to solve complex engineering problems.  
 
-I'm also looking for a role where I can have broader technical influence as a Staff Engineer - not just by writing code, but by helping shape architecture, mentoring engineers, and driving engineering best practices. From what I've learned about Visa's engineering organization, that aligns well with how I like to work and the kind of impact I want to have.
+I'm also looking for an opportunity where I can have broader technical influence - not just by writing code, but by helping shape architecture, mentoring engineers, and driving engineering best practices. From what I've learned about Visa's engineering organization, that aligns well with how I like to work and the kind of impact I want to have.
 
 
 **Introduction**  
