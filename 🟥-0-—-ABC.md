@@ -9,6 +9,21 @@ Over they past 10 years, I've designed and built large-scale backend system usin
 I'm also looking for a role where I can have broader technical influence as a Staff Engineer - not just by writing code, but by helping shape architecture, mentoring engineers, and driving engineering best practices. From what I've learned about Visa's engineering organization, that aligns well with how I like to work and the kind of impact I want to have.
 
 
+**Introduction**  
+
+* Tell me about yourself?
+* Walk me through your resume?
+* What are you working on now?
+
+**Behavioral Questions**  
+
+* Tell me about conflict?
+* Tell me about challenging project.
+* Tell me about failure?
+* Tell me about a time you influenced others without authority?
+
+
+
 # 🚀 General
 
 
