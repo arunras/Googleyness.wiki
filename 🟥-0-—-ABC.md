@@ -6,7 +6,9 @@ I'm interested in **Visa** because it's an opportunity to work on technology tha
 
 Over they past 10 years, I've designed and built large-scale backend system using Java, improved system reliability, scalability, and maintainability. I particularly enjoy driving architectural improvements and collaborating across teams to solve complex engineering problems.  
 
-I'm also looking for an opportunity where I can have broader technical influence - not just by writing code, but by helping shape architecture, mentoring engineers, and driving engineering best practices. From what I've learned about Visa's engineering organization, that aligns well with how I like to work and the kind of impact I want to have.
+I'm also looking for an opportunity where I can have broader technical influence - not just by writing code, but by helping shape architecture, mentoring engineers, and driving engineering best practices. 
+
+Based on what I’ve learned about Visa’s engineering culture, it seems like a place where I can contribute effectively while continuing to grow as an engineer. I’m excited by the opportunity to build software that tackles complex technical challenges and has a meaningful impact on millions of people.
 
 
 **Introduction**  
