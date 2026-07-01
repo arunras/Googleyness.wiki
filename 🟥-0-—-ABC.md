@@ -1,3 +1,50 @@
+# ✅ Visa
+
+✅ **Why Visa ❓**  
+
+I'm interested in **Visa** because it's an opportunity to technology that operates at an incredible global scale. Every transaction has to be processed securely, reliably, and with very low latency, and I enjoy solving exactly those kinds of distributed systems challenges.  
+
+Over they past 10 years, I've designed and built large-scale backend system using Java, improved system reliability, scalability, and maintainability. I particularly enjoy driving architectural improvements and collaborating across teams to solve complex engineering problems.  
+
+I'm also looking for a role where I can have broader technical influence as a Staff Engineer - not just by writing code, but by helping shape architecture, mentoring engineers, and driving engineering best practices. From what I've learned about Visa's engineering organization, that aligns well with how I like to work and the kind of impact I want to have.
+
+
+# 🚀 General
+
+
+💰 **3. Logistical & Foundational Screeners**  
+
+✅ **1 - What are your salary expectations for this role ❓**  
+
+**Safe Answer:**  
+
+I'm primarily focused on finding the right opportunity where I can contribute and continue to grow. That said, I'm looking for a compensation package that's competitive with the market, and reflects my experience and the responsibility of the role. I'm open to discussing the specific number once I learn more about the position and the overall package.  
+
+**If they Press for a Number**  
+
+Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **$180K to $220K**, depending on the responsibilities, location, and overall benefits package.
+
+> [!TIP]
+> As a **Senior Software Engineer** role, **avoid** giving a single number too early unless you've already researched the range and know it's competitive.  
+> If they press for a number: Since you have around 10 years of backend engineering experience and are interviewing for a Senior Software Engineer role, you could say **$180K to $220K**.
+
+---
+
+✅ **2. If offered, what is your earliest available start date ❓**  
+
+I would need to provide my current employer with a two-week notice, so my earliest start date would be approximately two weeks after accepting the offer. However, I'm flexible and can coordinate based on GM's hiring timeline. 
+
+
+**Collaborative Answer:**  
+> I can start about two weeks after accepting an offer. I want to ensure a smooth transition with my current team while also aligning with GM's onboarding needs. 
+
+
+
+
+
+
+***
+
 # ✅ Atoms
 
 ✅ **Why Atoms❓**  
@@ -72,35 +119,6 @@ I find it motivating that the software we build can have a direct impact on the 
 ✅ **3 — Which of GM's vehicle brands interest you the most ❓**  
 
 From a product perspective, I'm also impressed by the progress GM has made with its EV portfolio, especially the **Cadillac LYRIQ**. But what excites me even more is the underlying technology platform and the opportunity to contribute to the software powering future mobility.
-
----
-
-💰 **3. Logistical & Foundational Screeners**  
-
-✅ **1 - What are your salary expectations for this role ❓**  
-
-**Safe Answer:**  
-
-I'm primarily focused on finding the right opportunity where I can contribute and continue to grow. That said, I'm looking for a compensation package that's competitive with the market, and reflects my experience and the responsibility of the role. I'm open to discussing the specific number once I learn more about the position and the overall package.  
-
-**If they Press for a Number**  
-
-Based on my experience and the market for **Senior Software Engineer** role, I'm targeting a total compensation in the range of **$180K to $220K**, depending on the responsibilities, location, and overall benefits package.
-
-> [!TIP]
-> As a **Senior Software Engineer** role, **avoid** giving a single number too early unless you've already researched the range and know it's competitive.  
-> If they press for a number: Since you have around 10 years of backend engineering experience and are interviewing for a Senior Software Engineer role, you could say **$180K to $220K**.
-
----
-
-✅ **2. If offered, what is your earliest available start date ❓**  
-
-I would need to provide my current employer with a two-week notice, so my earliest start date would be approximately two weeks after accepting the offer. However, I'm flexible and can coordinate based on GM's hiring timeline. 
-
-
-**Collaborative Answer:**  
-> I can start about two weeks after accepting an offer. I want to ensure a smooth transition with my current team while also aligning with GM's onboarding needs. 
-
 
 ***
 
