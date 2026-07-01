@@ -2,7 +2,7 @@
 
 ✅ **Why Visa ❓**  
 
-I'm interested in **Visa** because it's an opportunity to to work on technology that operates at an incredible global scale. Every transaction has to be processed securely, reliably, and with very low latency, and I enjoy solving exactly those kinds of distributed systems challenges.  
+I'm interested in **Visa** because it's an opportunity to work on technology that operates at an incredible global scale. Every transaction has to be processed securely, reliably, and with very low latency, and I enjoy solving exactly those kinds of distributed systems challenges.  
 
 Over they past 10 years, I've designed and built large-scale backend system using Java, improved system reliability, scalability, and maintainability. I particularly enjoy driving architectural improvements and collaborating across teams to solve complex engineering problems.  
 
