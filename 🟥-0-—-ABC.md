@@ -12,7 +12,7 @@ I'm also looking for a role where I can have broader technical influence as a St
 # 🚀 General
 
 
-💰 **3. Logistical & Foundational Screeners**  
+💰 **Logistical & Foundational Screeners**  
 
 ✅ **1 - What are your salary expectations for this role ❓**  
 
