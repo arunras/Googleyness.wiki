@@ -14,6 +14,18 @@ I'm excited about this opportunity and the chance to bring my _technical experie
 
 *** 
 
+# ✅ Walk Me Through Your Resume?  
+
+Sure. I'm a backend software engineer with around 10 years of experience building scalable backend systems, primarily using Java.  
+
+I started my career as a Software Engineer in Cambodia, where I worked on full-stack Java applications. That role gave me a strong foundation in software engineering and taught me how to work with cross-functional and international teams.  
+
+After earning my Master's degree in Computer Science from the City College of New York, I then moved into enterprise backend development. At Wipro and later Infosys, I worked on large-scale backend applications and gradually took on more complex technical responsibilities. One of the most significant projects during that time was helping migrate a legacy C++ application to a Spring Boot microservices architectures. 
+
+Currently, I'm a Staff Software Engineer at Blue Yonder, where I contribute to large-scale supply chain application...[About Yourself?]
+
+***
+
 # ✅ Projects
 > ❓ Tell me about your past projects  
 
