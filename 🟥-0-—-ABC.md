@@ -4,9 +4,9 @@
 
 I'm interested in **Visa** because it's a great opportunity to work on technology that operates at a global scale. Every transaction has to be processed securely, reliably, and with very low latency, and I enjoy solving exactly those kinds of distributed systems challenges.  
 
-Over they past 10 years, I've designed and built large-scale backend system using Java, improved system reliability, scalability, and maintainability. I particularly enjoy driving architectural improvements and collaborating across teams to solve complex engineering problems.  
+Over the past 10 years, I've designed and built large-scale backend system using Java, improved system scalability, reliability, and maintainability. I particularly enjoy driving architectural improvements and collaborating across teams to solve complex engineering problems.  
 
-Based on what I’ve learned about Visa’s engineering culture, it seems like a place where I can contribute effectively while continuing to grow as an engineer. I’m excited by the opportunity to build software that tackles complex technical challenges and has a meaningful impact on millions of people.
+Based on what I’ve learned about Visa’s engineering culture, it seems like a place where I can contribute effectively while continuing to grow as an engineer. I’m excited by the opportunity to build software that solve complex technical challenges and has a meaningful impact on millions of people.
 
 
 **Introduction**  
