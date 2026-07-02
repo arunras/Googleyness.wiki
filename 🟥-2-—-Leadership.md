@@ -7,7 +7,7 @@ Sure - one example that stands out is when I mentored a junior developer on our 
 They were assigned to work on a backend feature in a Spring Boot service, but I noticed they were struggling with structuring the code properly. Most of their implementation was working, but it lacked separation of concerns, had tightly coupled logic, and was becoming difficult to maintain.  
 
 🎯 **Task:**  
-My goad was not only to help them complete the task but also to improve their understanding of **clean code** practices, backend design principles, and how to think in terms of **scalable systems**.  
+My goal was not only to help them complete the task but also to improve their understanding of **clean code** practices, backend design principles, and how to think in terms of **scalable systems**.  
 
 🚀 **Action:**  
 Instead of directly refactoring their code, I started by reviewing it with them and asking guiding questions like:  
