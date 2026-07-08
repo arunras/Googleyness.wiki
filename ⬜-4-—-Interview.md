@@ -18,3 +18,7 @@ I appreciate the information and look forward to continuing in the process.
 
 > [!TIP]
 > This leave the recruiter with the impression that you're **professional, personable, and genuinely interested in the opportunity**.
+
+⭐ **Library**  
+
+Just a quick note. I'm at the library right now. It should be quiet, but there may be occasional background noise. Thanks for your understanding.
