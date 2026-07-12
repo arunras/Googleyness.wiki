@@ -22,7 +22,30 @@ Based on what I’ve learned about Visa’s engineering culture, it seems like a
 * Tell me about failure?
 * Tell me about a time you influenced others without authority?
 
+---
+**Problem 1:**  
+There are `n` servers in the network arranged in ascending order of their capacity. IN the array `capacity`, the capacity of the ith server is `capacity[i]`, where 0 <= i < n.  
 
+The distance between two servers, `i` and `j`, is defined as the absolute difference in their capacities: `|capacity[i] - capacity[j]|`.  
+For  each server `i`, the closest server `j` is the one with the smallest distance to `i`, and this closest server is unique. To manage the network the following operations can be down to server `x`. Connect to any server `y` at a cost of `|capacity[x] - capacity[y]|` units.   
+
+Connect to the cost server of `x` for a fixed cost of one unit. Given `m` queries, each defined by two integers `fromServer[i]` and `toServer[j]`.  
+
+Find the minimum cost required to connect from `fromServer[i]` to `toServer[j]` for each query. The connection can be either direct or routed through a server `z`.
+
+**Problem 2:**  
+There are `server_nodes` servers connected by `server_edges` bidirectional connections. The connections are represented by the arrays `server_from` and `server_to`.  
+
+Search server can be assigned one of three CPU types:  
+1. Single-core  
+2. Dual-score  
+3. Triple-core  
+
+Note:  
+The graph contains no self loop or multiple edges. Server nodes `0` based indexed.  
+A network is considered valid if, for every connection, the total number of cores in the two connected servers is `odd`.  
+Determine the total number of ways to assign CPUs to the servers to create a valid network.  
+Return the result modulo `10^9 + 7`.
 
 # 🚀 General
 
