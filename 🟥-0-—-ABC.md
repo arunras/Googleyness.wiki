@@ -45,7 +45,9 @@ Note:
 The graph contains no self loop or multiple edges. Server nodes `0` based indexed.  
 A network is considered valid if, for every connection, the total number of cores in the two connected servers is `odd`.  
 Determine the total number of ways to assign CPUs to the servers to create a valid network.  
-Return the result modulo `10^9 + 7`.
+Return the result modulo `10^9 + 7`.  
+
+Solution: https://leetcode.com/problems/is-graph-bipartite/submissions/2066662489/
 
 # 🚀 General
 
