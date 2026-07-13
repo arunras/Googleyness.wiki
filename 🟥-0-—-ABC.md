@@ -24,14 +24,16 @@ Based on what I’ve learned about Visa’s engineering culture, it seems like a
 
 ---
 **Problem 1:**  
-There are `n` servers in the network arranged in ascending order of their capacity. IN the array `capacity`, the capacity of the ith server is `capacity[i]`, where 0 <= i < n.  
+There are `n` servers in the network arranged in ascending order of their capacity. IN the array `capacity`, the capacity of the ith server is `capacity[i]`, where `0 <= i < n`.  
 
 The distance between two servers, `i` and `j`, is defined as the absolute difference in their capacities: `|capacity[i] - capacity[j]|`.  
 For  each server `i`, the closest server `j` is the one with the smallest distance to `i`, and this closest server is unique. To manage the network the following operations can be down to server `x`. Connect to any server `y` at a cost of `|capacity[x] - capacity[y]|` units.   
 
 Connect to the cost server of `x` for a fixed cost of one unit. Given `m` queries, each defined by two integers `fromServer[i]` and `toServer[j]`.  
 
-Find the minimum cost required to connect from `fromServer[i]` to `toServer[j]` for each query. The connection can be either direct or routed through a server `z`.
+Find the minimum cost required to connect from `fromServer[i]` to `toServer[j]` for each query. The connection can be either direct or routed through a server `z`.  
+
+Solution: https://leetcode.com/problems/candy/submissions/2066695841/
 
 **Problem 2:**  
 There are `server_nodes` servers connected by `server_edges` bidirectional connections. The connections are represented by the arrays `server_from` and `server_to`.  
