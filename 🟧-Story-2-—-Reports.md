@@ -4,7 +4,7 @@
 👉 Best for: **failure, ambiguity, stakeholder alignment**
 
 ⚠️ **SITUATION:**  
-I led backend development for a Shipment Reporting capability, but requirements were not clearly defined, especially around filter and grouping.
+I led backend development for a Shipment Reporting capability, but requirements were not clearly defined, especially around filtering and grouping.
 
 🎯 **TASK:**  
 My goal was to deliver a flexible reporting system that met stakeholder expectations.
