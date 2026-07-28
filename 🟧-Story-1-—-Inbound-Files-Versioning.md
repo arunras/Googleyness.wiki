@@ -7,12 +7,12 @@
 We had a backend system processing inbound files with multiple versions and formats, but there was no clear standard for handling version differences across teams.
 
 🎯 **TASK:**  
-My goal was to design a scalable solution that could handle both **current** and **future versions** without code duplication or fragile logic.
+My goal was to design a scalable solution that could handle both **current** and **future versions** without code duplication and improve consistency.
 
 🚀 **ACTION:**  
 * Identified lack of **explicit version handling** as root problem
 * Drove alignment with Platform team to expose **explicit version metadata in interface**
-* Designed solution using **Template Method pattern** for version-specific
+* Designed solution using **Template Method pattern**, where common-logic is centralized and version-specific logic is isolated.
 * Ensured **backward compatibility and incremental adoption**
 * Influenced cross-team instead of solving locally
 
