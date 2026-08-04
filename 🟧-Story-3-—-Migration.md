@@ -16,7 +16,7 @@ First, I identified logical service boundaries by breaking monolith into busines
 
 To void disrupting production, I gradually moved functionality from legacy system to the new services using the **Strangler Pattern**. This allowed the legacy application and the new microservices to run side by side while we migrated functionality piece by piece.  
 
-As part of modernization, I also improved engineering practices by writing cleaner, more modular code, strengthen error handling, improving automated testing, and adding logging and monitoring so we had much better visibility into production.  
+As part of modernization, I also improved engineering practices by writing cleaner, more modular code, strengthen error handling, and adding logging and monitoring so we had much better visibility into production.  
 
 Since the migration affected multiple teams, I collaborated closely with engineers across the organization to align on APIs, integration points, and rollout plans. Throughout the project, we continued delivering new business features so modernization never blocked production development.  
 
