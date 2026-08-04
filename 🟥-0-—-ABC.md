@@ -8,6 +8,7 @@ Over the past 10 years, I've designed and built large-scale backend system using
 
 Based on what I’ve learned about Visa’s engineering culture, it seems like a place where I can contribute effectively while continuing to grow as an engineer. I’m excited by the opportunity to build software that solve complex technical challenges and has a meaningful impact on millions of people.
 
+---
 
 **Introduction**  
 
