@@ -12,7 +12,7 @@ The goal was to modernize the platform by moving to a Spring Boot microservices 
 
 Instead of rewriting everything at once, I chose an **incremental migration strategy**, which significantly reduced risk.  
 
-First, I identified logical service boundaries by breaking monolith into business domains. I then built independent Spring Boot microservices with well-defined APIs.
+First, I identified service boundaries by breaking monolith into business domains. I then built independent Spring Boot microservices with well-defined APIs.
 
 To void disrupting production, I gradually moved functionality from legacy system to the new services using the **Strangler Pattern**. This allowed the legacy application and the new microservices to run side by side while we migrated functionality piece by piece.  
 
