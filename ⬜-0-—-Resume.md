@@ -21,7 +21,8 @@ ____
 
 ## PROFESSIONAL EXPERIENCE
 
-✅ **Staff Software Engineer — Blue Yonder, _Dallas, TX_** &emsp; `May 2022 — Present`  
+✅ **Staff Software Engineer — Blue Yonder, _Dallas, TX_**  
+`May 2022 — Present`  &emsp; _Enterprise Supply Chain Platfroms_  
 
 * Design and develop scalable backend services using Java and Oracle supporting enterprise supply chain platforms handling high-volume operational workloads.
 * Apply clean architecture and enterprise design patterns to build maintainable, high-throughput production systems.
