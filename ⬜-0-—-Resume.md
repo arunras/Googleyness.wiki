@@ -1,3 +1,38 @@
+*Last updated:* `2026-10-08`
+
+**ARUN RASMEY**  
+Staff Software Engineer  
+Austin, TX | arun***@gmail.com | (929) 686-**** | linkedin.com/in/arunras
+___
+
+## ✅ SUMMARY
+Staff Software Engineer with 10+ years of experience designing and building highly scalable, low-latency distributed backend systems using **Java**. Proven track record in modernizing legacy monolithic architectures into resilient microservices, optimizing database performance, and driving engineering excellence. Strong foundation in system design, distributed patterns, and advanced data structure/algorithms with `800+` LeetCode problems solved.
+
+## 🚀 TECHNICAL SKILLS
+| Languages | Java, Python, C/C++, SQL|
+|:---|:---|
+| Backend & Frameworks | Spring Boot, REST APIs, Microservices Architecture |
+| Databases | Oracle, Relational Design, Query Optimization |
+| Architecture & Systems | Distributed Systems, API Design, Service Oriented Architecture, System Design, Scalability |
+| Tools | Git, Perforce, CI/CD pipelines |
+| Core Computer Science | Algorithms, Data Structures, System Design |
+
+____
+
+## PROFESSIONAL EXPERIENCE
+
+✅ **Staff Software Engineer — Blue Yonder, _Dallas, TX_** &emsp; `May 2022 — Present`  
+
+* Design and develop scalable backend services using Java and Oracle supporting enterprise supply chain platforms handling high-volume operational workloads.
+* Apply clean architecture and enterprise design patterns to build maintainable, high-throughput production systems.
+* Refactor complex legacy services to drastically improve performance, reduce end-to-end latency, and enhance horizontal scalability.
+* Lead rigorous code reviews, mentor senior and mid-level engineers, and drive architecture knowledge-sharing sessions to elevate team code quality.
+* Collaborate cross-functionally with product and infrastructure teams to design fault-tolerant distributed services ensuring high availability.
+
+
+---
+---
+
 *Last updated:* `2026-04-18`
 
 **ARUN RASMEY**  
