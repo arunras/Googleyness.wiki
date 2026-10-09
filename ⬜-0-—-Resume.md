@@ -1,4 +1,4 @@
-*Last updated:* `2026-10-08`
+*Last updated:* `2026-10-09`
 
 **ARUN RASMEY**  
 Staff Software Engineer  
@@ -28,7 +28,16 @@ ____
 * Apply clean architecture and enterprise design patterns to build maintainable, high-throughput production systems.
 * Refactor complex legacy services to drastically improve performance, reduce end-to-end latency, and enhance horizontal scalability.
 * Lead rigorous code reviews, mentor senior and mid-level engineers, and drive architecture knowledge-sharing sessions to elevate team code quality.
-* Collaborate cross-functionally with product and infrastructure teams to design fault-tolerant distributed services ensuring high availability.
+* Collaborate cross-functionally with product and infrastructure teams to design fault-tolerant distributed services ensuring high availability.  
+
+✅ **Senior Software Engineer — Infosys (Client: Verizon), _Richardson, TX_**  
+`Dec 2018 — May 2022`  &emsp; _E-commerce_   
+
+* Modernized legacy C++ fulfillment systems into a modular, Java Spring Boot microservices architecture for e-commerce shipment and warehouse management, boosting throughput and reliability.
+* Engineered distributed RESTful APIs and backend services to orchestrate real-time order routing, inventory synchronization, and carrier processing in high-volume retail environment.
+* Optimized warehouse database queries and access patterns, significantly cutting order-processing latency during peak seasonal shopping loads.
+* Contributed to core system design and architecture discussions for supply chain and fulfillment modules, championing microservices best practices, event-driven patterns, and fault-tolerant distributed transactions.
+* Mentored junior engineers, established rigorous code review standards, and accelerated feature delivery velocity for mission-critical logistics and warehouse execution components.
 
 
 ---
