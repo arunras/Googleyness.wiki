@@ -16,6 +16,19 @@ I'm excited about this opportunity and the chance to bring my _technical experie
 
 # ✅ Walk Me Through Your Resume?  
 
+Sure! I'm a Staff Software Engineer with over 8 years of experience designing and   building scalable distributed backend systems with low-latency and high-throughput.  
+
+Right now at Blue Yonder, I focus on building and scaling enterprise supply chain platforms using Java and Oracle. My day-to-day involves applying clean architecture patterns, refactoring complex legacy pipelines to slash latency, and leading code reviews and technical mentorship across the team.
+
+Before that, at Infosys with Verizon, I led the modernization of legacy C++ fulfillment systems into a modular, Java Spring Boot microservices architecture. That project was all about handling massive retail transaction spikes, optimizing database access patterns, and ensuring zero-downtime reliability during peak shopping seasons.
+
+Earlier in my career at Wipro (Client: Capital One), I built high-volume transaction processing pipelines and secured payment APIs under strict financial SLAs.
+
+Throughout my career, I've maintained a strong focus on core computer science fundamentals - I've solved over 800 LeetCode problems - and I love tackling complex architectural challenges.
+I'm really excited about this role because it combines my background in distributed systems with and opportunity to build products at massive scale.
+
+___
+
 Sure. I'm a backend software engineer with around 10 years of experience building scalable backend systems, primarily using Java.  
 
 I started my career as a Software Engineer in Cambodia, where I worked on full-stack Java applications. That role gave me a strong foundation in software engineering and taught me how to work with cross-functional and international teams.  
