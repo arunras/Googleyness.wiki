@@ -1,4 +1,4 @@
-*Last updated:* `2026-10-09`
+*Last updated:* `2026-10-12`
 
 **ARUN RASMEY**  
 Staff Software Engineer  
@@ -17,7 +17,7 @@ Staff Software Engineer with 10+ years of experience designing and building high
 | Tools | Git, Perforce, CI/CD pipelines |
 | Core Computer Science | Algorithms, Data Structures, System Design |
 
-____
+___
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -39,8 +39,36 @@ ____
 * Contributed to core system design and architecture discussions for supply chain and fulfillment modules, championing microservices best practices, event-driven patterns, and fault-tolerant distributed transactions.
 * Mentored junior engineers, established rigorous code review standards, and accelerated feature delivery velocity for mission-critical logistics and warehouse execution components.
 
+✅ **Senior Software Engineer — Wipro (Client: Capital One), _Plano, TX_**  
+`May 2018 — Dec 2022`  &emsp; _Transaction Systems_   
+
+* Developed robust backend services for high-volume financial transaction processing and account payment systems using Java and Spring Boot.
+* Designed and delivered clean RESTful APIs and secure service-layer components to streamline cross-system enterprise integrations across banking platforms.
+* Optimized complex database queries and asynchronous event-driven workflows to minimize response latency and maximize throughput for critical credit and payment pipeline. 
+* Diagnosed and resolved critical production incident swiftly under rigorous financial SLAs, ensuring zero-downtime compliance and system stability.
+
+✅ **Embedded Software Engineer — IPG Photonics, _Oxford, MA_**  
+`Jul 2013 — Sep 2014`  &emsp; _Laser Control Systems_  
+
+* Developed low-level embedded software components in C/C++ for laser control systems, ensuring reliable real-time hardware-software interaction.
+* Designed firmware logic and hardware drivers for real-time device telemetry, communication, and monitoring.
+* Partnered closely with electrical and hardware engineering teams to integrate embedded systems and guarantee operational stability.
+
+✅ **Software Developer — JC Group, _Cambodia_**  
+`Jan 2011 — Apr 2013`  &emsp; _Web Applications_  
+
+* Built full-stack web applications utilizing Java for backend services and JavaScript for fronted interfaces to optimize internal business operations.
+* Designed and launched RESTful APIs, core server logic, and responsive UI components for seamless data flow.  
+
+___
+
+## ✅ EDUCATION
+* **M.Sc in Computer Science**, The City College of New York
+* **B.Sc in Computer Science**, The Royal University of Phnom Penh
+
 
 ---
+***
 ---
 
 *Last updated:* `2026-04-18`
