@@ -1,4 +1,4 @@
-## 🚀 Questions
+## 💰 Salary Negotiation
 
 <details>
 <summary><b>What is your salary expectation?</b></summary>
